@@ -445,6 +445,7 @@ facility:3045e019beda79040a7f
 facility:30823de6ad12dfa8c87c
 facility:3089da7d77832ec2777b
 facility:30939fef053abcf1f086
+facility:30cf26dc22101afb0e36
 facility:30d618f66695f23d1dfb
 facility:30e0fc09725c12e0e8dd
 facility:3111d1154fe84c50194c
@@ -809,6 +810,7 @@ facility:5a23d490ca27a572e739
 facility:5a5a794743eef99d3b02
 facility:5a64f24ab14556b01695
 facility:5a92aa82d33ba96d166a
+facility:5aa2989c6d63368b808b
 facility:5acc93436452de8aa8ef
 facility:5ae104c9f4a36236ca0e
 facility:5af2e4f0200e07e745fd
@@ -1528,6 +1530,7 @@ facility:aba1987449f17bd89eeb
 facility:abbac96e797681e7b44d
 facility:abe25061e820aed1dd99
 facility:ac18e9124ecade6b3ac2
+facility:ac2b0a4e3777cbfc353b
 facility:ac59e49cd15323ec5e6c
 facility:ac641a730c22e9a9e203
 facility:ac6ea37401d23e41ca2c
@@ -1592,6 +1595,7 @@ facility:b378272b850299e19681
 facility:b37f2e4c67a186b4d33b
 facility:b3802474334ac6786023
 facility:b39dcc83c4ab5076ea64
+facility:b3a56bfa55364ebb62f0
 facility:b3b6d473ee6799b6e9c9
 facility:b3d29bfbfea82d1cd358
 facility:b3d6bc831c33629964eb
@@ -1769,6 +1773,7 @@ facility:c626d2bc9328f54f9d0d
 facility:c6348887333bb8f7c5f4
 facility:c637ef0006bc5eb5f6eb
 facility:c63bf19c3f8dc66e6831
+facility:c6531ceafbcfef74dfb8
 facility:c65a2064e54f79fb17e7
 facility:c674c9c6cf4aab8c600c
 facility:c69f67c36fd85db33a0d
@@ -1785,6 +1790,7 @@ facility:c7ac98dbcffc338e8aee
 facility:c7bf55faacacef23e2ba
 facility:c7ca7df97022e36d633f
 facility:c82e422fec2f37646820
+facility:c883f6e4fd98df7f381b
 facility:c896bdf6bee96564f695
 facility:c8b9bb18011cec6ac905
 facility:c8cd2d4a1cf46b13aae3
@@ -1896,6 +1902,7 @@ facility:d756e9f63eea8cae5690
 facility:d76db9ba560f1412fa1f
 facility:d77461ab78728bf9276f
 facility:d782a34fb91eadcdd6db
+facility:d794099cb3831de204ba
 facility:d7a7ad101f71ba71550e
 facility:d7b91a6888e89f0ab5a5
 facility:d7e79cd03f79e8f1c71a
@@ -2143,6 +2150,7 @@ facility:f3b99161ea85601b90b8
 facility:f3c5be8cffa3929ebfa1
 facility:f41446d1c20e1ed31e5e
 facility:f458436e8f391e1554e2
+facility:f460bcab8078111141eb
 facility:f49b070868feadf677d8
 facility:f4aa7384128e718fd0c0
 facility:f4b04164af6449f2cfae
@@ -2212,6 +2220,7 @@ facility:fc97083ff1979f72d299
 facility:fce2c92178d9f5df3119
 facility:fcf8c166475fd9de4aa8
 facility:fd0da64f6447815a792b
+facility:fd0f9293991d987b3225
 facility:fd3412f22129cb15768d
 facility:fd43ddd82347ddc0cfe6
 facility:fd5e4f04dbd011ff0036
@@ -2284,11 +2293,13 @@ title:00f423e9b31014f52f69
 title:00f8e3c4049cab4893b5
 title:010cdb5083239e93e103
 title:0112e9b6f6bd2282e35e
+title:011f546d94d37d782eac
 title:011f59f170f651ffee10
 title:0121c67f7fa1792e5e5e
 title:01233bdd3ab49e15f628
 title:012a524c5cd0a3a605cc
 title:01343dfb968fbd99d044
+title:01417bb419b8356e670e
 title:015e8d254e56819984b6
 title:016d1e14fd5c32498529
 title:017e5f29889310800a8d
@@ -2470,6 +2481,7 @@ title:06fb99d575e8850f4aac
 title:070790b424b42e7c1eac
 title:070b79e870fe1f4600d5
 title:07140340738b24cbc99f
+title:0721617c4f132d7e87a8
 title:073047e468520b047f14
 title:0737ad0d84d4e869db43
 title:0747d2ee56b0a1261596
@@ -2827,6 +2839,7 @@ title:1237371b46307231bfa3
 title:12385d6efa09693f9256
 title:123976ae5f22f74e5f6c
 title:124642a72bdf99ea81f1
+title:125d38ef58da3fbba204
 title:125dafe0b31ee719bc3a
 title:126ba0c5079154f55c9d
 title:1271709039ca28451f83
@@ -4063,6 +4076,7 @@ title:367d3a8b4a7d733e96f9
 title:367ec752ad988f1c4f4d
 title:369a4257141d3f643c34
 title:36a441d900360c5b086b
+title:36a7598b088e13187513
 title:36ad54aa01b49abf8132
 title:36b45493118b22b88e56
 title:36be41b1e8ded719513d
@@ -4986,6 +5000,7 @@ title:51498d2e0e4a5c843cb8
 title:514a9d170800b86f7ec8
 title:514b57b8a2bf78ef97bb
 title:514cae281d420e905714
+title:514f9ba49b8394ffcec9
 title:5152f7caffc6da48f824
 title:516dfa77d515072e5407
 title:518504d44e46da9a0b56
@@ -5337,6 +5352,7 @@ title:5b96f0a1ca732481d3b7
 title:5ba1c97a457a8e45cda6
 title:5ba401662ea66198afc2
 title:5bb343ed027899e14425
+title:5bb3c9e0c31740829486
 title:5bc8711614d11c8960f6
 title:5bcaf338605c3093fb2d
 title:5bd3baaf399abd33fb1f
@@ -5451,8 +5467,10 @@ title:5effad296434b56327da
 title:5f02b900fecf948e6a4a
 title:5f06906113c049d855c4
 title:5f08d12d6afcfcc92afc
+title:5f0fa6fefc32a649d12a
 title:5f13371647fff6b491b4
 title:5f1481d795653f20518c
+title:5f17e539d59afc36b69a
 title:5f1f3f6a4d7bea75b845
 title:5f1f50de06239698f15b
 title:5f2b08ff360ff4758eee
@@ -5678,6 +5696,7 @@ title:66c6c878a022f899ee13
 title:66d0693b826df85b9721
 title:66dcc3165a5da80eddd2
 title:66de5fa34e779f8f2fc9
+title:66e17390142c0ba37832
 title:66e1e01dd81266eab2fb
 title:66e1f99d02126e9253a5
 title:66e32e3ce3348a3902ae
@@ -5851,6 +5870,7 @@ title:6ba96f03dd9c73070bdf
 title:6bafdf0a74b540d2a9db
 title:6bb5eafced8086c7f6fa
 title:6bb94c1bd12ae5fdbf7f
+title:6bce0cb36c3aa53ba524
 title:6bcf10ddb30ead36a39e
 title:6bd55aa6e7e3f802bb34
 title:6bda04b9d08059868839
@@ -6310,6 +6330,7 @@ title:795d2dcbc5fe63418306
 title:795feac335e8a5bbb11a
 title:796a674e4770720c6747
 title:796bcc16e0e060925d11
+title:797078d8b3e1fd7edcc5
 title:797530ca8b98765451c5
 title:7984e22ba066e28688a8
 title:7985cc48618ddfe0ed78
@@ -6452,6 +6473,7 @@ title:7d74f0fa5604c3ad4b95
 title:7d7d592643b89bf5fbfb
 title:7d817746c7497a60e496
 title:7d82af9431d1255741df
+title:7d9f1b1ee85b6fb2c7c1
 title:7da4780f76dc9dc97f39
 title:7da9758c81191793bde3
 title:7daeafb83c07763de98f
@@ -6992,6 +7014,7 @@ title:8c24d3da282d8b12e997
 title:8c29861d4e4bf4719250
 title:8c2ce7a198a73fefaf6d
 title:8c35149a0668a9cbd0df
+title:8c49b23fc667acdb5b04
 title:8c4e4dc027ccbf548a5d
 title:8c54439ad11f98f3bd19
 title:8c5ba8c36d3bba543ef9
@@ -7523,6 +7546,7 @@ title:9b3e2877777f9c911fa7
 title:9b46e2fa50b19ab08361
 title:9b540836844419888d38
 title:9b54f27f6af6b734801c
+title:9b57614931e3c61bd7d7
 title:9b5a3c6e4928a52fe17d
 title:9b6446cc9a51a0ed8c24
 title:9b6a3b51e76eee4ff0c8
@@ -7674,6 +7698,7 @@ title:9fb31f4df0d8b7c33d9e
 title:9fb6586a8af2fc5d4de7
 title:9fb6faed851f2e3a81af
 title:9fbf46e025e28ec7a90e
+title:9fd2eea8e1a1ceaf78c1
 title:9fda8e6aa81b3f234e13
 title:9fde0a899a12da2675cd
 title:9fe7c7bb96a8547a095d
@@ -7726,6 +7751,7 @@ title:a1372fe83501591f93fa
 title:a13d19723c38355c149c
 title:a14c6e588b64011cffe7
 title:a14d15062a35ec6fa44a
+title:a14edfcc0fb48bad50db
 title:a150d2c674d662bfc300
 title:a160109b341c66651a03
 title:a16daab9ff485296e9a2
@@ -7778,6 +7804,7 @@ title:a2ba6c716e9a48c2604e
 title:a2bbb14d19bd0e474fe6
 title:a2c15d707d2f56d4e62e
 title:a2c3c092ea57aba13b6e
+title:a2cb0ab9df8d0feabd05
 title:a2d3383461ad73626ce5
 title:a2d37b3c9ce6b2da49bd
 title:a2da5e1df2939cfebdde
@@ -7829,6 +7856,7 @@ title:a3efde973c5b01593ef5
 title:a3f14e8a52a2fc7fa80d
 title:a3f867945b7966b9a8ce
 title:a3fafd04141ca1aafbff
+title:a3fce9a1b6b98b082084
 title:a40ad2eebb57dc5d9f43
 title:a42259f74240b83861ff
 title:a44629bb43d542eed8fa
@@ -8003,6 +8031,7 @@ title:a8f5fa8b15ceca48f2d6
 title:a8f6b52ee6c6c663baaf
 title:a8fc8b6bfdcb6b2d2b9b
 title:a9059ab86050c94aafd5
+title:a90d55768b26d1524edf
 title:a90f07d55a53b556ba76
 title:a91b54a0ceca8d0bb621
 title:a933dfa8401dff0b4be1
@@ -9320,6 +9349,7 @@ title:cf50bfaebcbef3d01003
 title:cf5c17ee0e7091fcd82b
 title:cf5d2cfea89f9ec85dfe
 title:cf616916c9cfc5de4e0d
+title:cf68dfa1d4d71b757bd4
 title:cf6b4cacf43d3341281c
 title:cf766a2fde839084dbef
 title:cf7be764ebf1b46488c3
@@ -9650,6 +9680,7 @@ title:d98378b768f11e74ea74
 title:d98a9ecbad4917beca0a
 title:d98e534ab3bab1bfb764
 title:d99140603aa23628b13b
+title:d995ac74a6b048fa4666
 title:d998a5a10cc98ffcf504
 title:d99a7d830ce6b38d1510
 title:d9ae9f1010d90174b863
@@ -9730,6 +9761,7 @@ title:dbcae84430c87d5da054
 title:dbd88a2a3ff5e35e8d8c
 title:dbdd6f9bffd85559847b
 title:dbdec7644bd0a848ca28
+title:dc034c48a600d9115233
 title:dc0bb4787cdffe5183db
 title:dc12f6b5c46882f15439
 title:dc143829867859c0f8ef
@@ -10257,6 +10289,7 @@ title:eb915efd66daeab2cfdf
 title:eb927d70f79aab15bd43
 title:eb948ce12376d4c07e1e
 title:eb94bea7ad65c25f8724
+title:eba0ba0e83f5df111f6d
 title:eba74e99ac21083e18f6
 title:ebaccff86efbdff3be0a
 title:ebbc8145588340e3a15c
@@ -10463,6 +10496,7 @@ title:f1ae38c93229cf2b07f6
 title:f1b8cec471b9a5fe3343
 title:f1bb91611fa3ba92c316
 title:f1bd3b4da60972d7f232
+title:f1c5278321d1a34f21bd
 title:f1d93c295a9cd3f4c938
 title:f1f1b1c6e5a69a6edab5
 title:f1f83ef3040efc4335dc
@@ -10501,6 +10535,7 @@ title:f2e1770ee33f5dd8b79d
 title:f2e4693606f05ab445a0
 title:f2e652ec1c78710e478c
 title:f2e86167105c90d2d075
+title:f2eccce6c8b2156af357
 title:f2ef0a00c4aef3d789d9
 title:f2f16430624f6ae2a647
 title:f2f2863121e178598097
@@ -10699,6 +10734,7 @@ title:f925fe74dbb27795e3be
 title:f9285179e03f84f56bbf
 title:f92adac0fe3440d778a1
 title:f92b8156dfbc1280d16c
+title:f92ddc49fe1cc08505a7
 title:f936e800f0a525728288
 title:f941f247f9f30981177f
 title:f94945548d9ed32b2dee
@@ -10730,6 +10766,7 @@ title:fa35075bc7623d464c83
 title:fa374e2804446ce8a29c
 title:fa38fa5945c6c7ffe7d4
 title:fa4cd58e3dfe79d417af
+title:fa59472537782b5aed52
 title:fa730e6e744409a688b6
 title:fa8bb8b42167d7155844
 title:fa988bf4ad192d56b76a
@@ -10783,6 +10820,7 @@ title:fc174221ad2d222d21d6
 title:fc19c947d0ff5c0f08dd
 title:fc1f17b07c4ed5fe4789
 title:fc22370287f1807a5609
+title:fc253b5fea5f782e41a3
 title:fc2a2a3ae5124d50fbe9
 title:fc2d17a17507a9da19ef
 title:fc34657ab928e951d17e
@@ -11465,6 +11503,7 @@ topic:30557fd555cfeac9b74b
 topic:30823de6ad12dfa8c87c
 topic:3089da7d77832ec2777b
 topic:30939fef053abcf1f086
+topic:30cf26dc22101afb0e36
 topic:30d618f66695f23d1dfb
 topic:30e0fc09725c12e0e8dd
 topic:30f89e3f84b5d5660ed4
@@ -11919,6 +11958,7 @@ topic:5a4bf985722e4f53659f
 topic:5a5a794743eef99d3b02
 topic:5a64f24ab14556b01695
 topic:5a92aa82d33ba96d166a
+topic:5aa2989c6d63368b808b
 topic:5acc93436452de8aa8ef
 topic:5ae104c9f4a36236ca0e
 topic:5af2e4f0200e07e745fd
@@ -12862,6 +12902,7 @@ topic:aba1987449f17bd89eeb
 topic:abbac96e797681e7b44d
 topic:abe25061e820aed1dd99
 topic:ac18e9124ecade6b3ac2
+topic:ac2b0a4e3777cbfc353b
 topic:ac59e49cd15323ec5e6c
 topic:ac641a730c22e9a9e203
 topic:ac6ea37401d23e41ca2c
@@ -12939,6 +12980,7 @@ topic:b3802474334ac6786023
 topic:b38a4a50c50b05d5ef83
 topic:b39dcc83c4ab5076ea64
 topic:b39dd441063f8c7ab387
+topic:b3a56bfa55364ebb62f0
 topic:b3b6d473ee6799b6e9c9
 topic:b3d29bfbfea82d1cd358
 topic:b3d6bc831c33629964eb
@@ -13033,6 +13075,7 @@ topic:ba94c288b0d491484fc7
 topic:ba9ed3e14cb9b23fd2b2
 topic:baabcb70e23620e4b6b7
 topic:badcc30fa5099d20e726
+topic:baf2d0f5f67c7e4ef0b8
 topic:bafcf9c50b0ee895d5ca
 topic:bb040adbda037e336754
 topic:bb28344e7bddf4195876
@@ -13176,6 +13219,7 @@ topic:c6348887333bb8f7c5f4
 topic:c637ef0006bc5eb5f6eb
 topic:c63921fc44ca227e6cf2
 topic:c63bf19c3f8dc66e6831
+topic:c6531ceafbcfef74dfb8
 topic:c65a2064e54f79fb17e7
 topic:c674c9c6cf4aab8c600c
 topic:c69f67c36fd85db33a0d
@@ -13197,6 +13241,7 @@ topic:c7f29979a81800a4e36f
 topic:c82e422fec2f37646820
 topic:c855afb810f89d3d3ba8
 topic:c871c58a0cdc643df118
+topic:c883f6e4fd98df7f381b
 topic:c896bdf6bee96564f695
 topic:c8a719126f86a09132fc
 topic:c8b9bb18011cec6ac905
@@ -13341,6 +13386,7 @@ topic:d76db9ba560f1412fa1f
 topic:d77461ab78728bf9276f
 topic:d782a34fb91eadcdd6db
 topic:d790a4ebd0aef42cd7f4
+topic:d794099cb3831de204ba
 topic:d7a7ad101f71ba71550e
 topic:d7b91a6888e89f0ab5a5
 topic:d7e79cd03f79e8f1c71a
@@ -13674,6 +13720,7 @@ topic:f422f033e79feb32e72e
 topic:f4335a17539e2af6bc91
 topic:f4518f6e33e002fa497e
 topic:f458436e8f391e1554e2
+topic:f460bcab8078111141eb
 topic:f49b070868feadf677d8
 topic:f4aa7384128e718fd0c0
 topic:f4b04164af6449f2cfae
@@ -13766,6 +13813,7 @@ topic:fce2c92178d9f5df3119
 topic:fce71c098a780a3dd6ca
 topic:fcf8c166475fd9de4aa8
 topic:fd0da64f6447815a792b
+topic:fd0f9293991d987b3225
 topic:fd3412f22129cb15768d
 topic:fd43ddd82347ddc0cfe6
 topic:fd57d91097a6080ce79a
@@ -14135,6 +14183,7 @@ url:dtimes.jp/post-1416124/
 url:dtimes.jp/post-1430665/
 url:dxmagazine.jp/news/2623ko452/
 url:dxmagazine.jp/news/trytoda2625-9/
+url:e-kensin.net/n/n239595e8d721
 url:e-kensin.net/n/n300ca1df3d7c
 url:e-kensin.net/n/n32f0215417a6
 url:e-kensin.net/n/n4e9b466fcdd8
@@ -14329,6 +14378,7 @@ url:hiroshima.keizai.biz/headline/4726/
 url:hiroshima.keizai.biz/release/676570/
 url:hokkaido-nl.jp/article/42894
 url:hokkaido-nl.jp/article/44198
+url:honichi.com/events/seminars/202612_plazaosaka/
 url:honichi.com/news/2026/06/18/flightnewroute2026summer/
 url:honichi.com/news/2026/06/18/iata-middleeast/
 url:honichi.com/news/2026/06/18/mastercard-ai/
@@ -14534,6 +14584,7 @@ url:hotelbank.jp/investment/foreign-investor-japan-hotel-capital-flow-census-202
 url:hotelbank.jp/investment/former-hotel-fufu-yamanashi-public-tender-2026-renovation-lease-payback/
 url:hotelbank.jp/investment/forward-commitment-hotel-pipeline-2027-2028/
 url:hotelbank.jp/investment/fujisawa-station-south-391-redevelopment-hotel-floor-required-adr-2026/
+url:hotelbank.jp/investment/fukushima-new-hotels-2026-supply-quality/
 url:hotelbank.jp/investment/fukushima-station-east-redevelopment-no-hotel-floor-room-stock-2026/
 url:hotelbank.jp/investment/fukuyama-station-south-14-room-hotel-2027-himawari-kogyo-site-evaluation/
 url:hotelbank.jp/investment/genkai-capital-hotel-funds-4-deals-vehicle-lender-comparison-2026/
@@ -14888,6 +14939,7 @@ url:hotelbank.jp/revenue-management/rm-booking-curve-three-checkpoints-45-30-las
 url:hotelbank.jp/revenue-management/rm-traveler-mix-settled-adr-2026/
 url:hotelbank.jp/revenue-management/sendai-pageant-2026-booking-curve-aoba/
 url:hotelbank.jp/revenue-management/shimane-obon-2026-booking-curve-t45-t30-t14/
+url:hotelbank.jp/revenue-management/shizuoka-city-business-settled-adr-2026-10-base-effect/
 url:hotelbank.jp/revenue-management/shizuoka-city-vs-business-adr-yoy-volatility-2026/
 url:hotelbank.jp/revenue-management/tokyo-city-business-hotel-settled-adr-yoy-2026-10/
 url:hotelbank.jp/revenue-management/toyama-owara-2026-weekday-demand-booking-curve/
@@ -14954,6 +15006,7 @@ url:hotelbank.jp/supply-pipeline/new-hotel-supply-shock-adr-2026-summer-4markets
 url:hotelbank.jp/supply-pipeline/new-hotels-2026q1-price-rampup-six-months-market-index/
 url:hotelbank.jp/supply-pipeline/new-hotels-2026q4-32-properties-net-new-2730-rooms-vs-rebrand-1km-increase/
 url:hotelbank.jp/supply-pipeline/new-lodging-2023-cohort-ota-listing-continuation-2026/
+url:hotelbank.jp/supply-pipeline/niigata-new-hotel-openings-2026-20-properties-798-rooms-net-new-565-yuzawa-tokamachi-nagaoka/
 url:hotelbank.jp/supply-pipeline/oita-new-hotel-openings-2026-67-properties-496-rooms-beppu-yufuin/
 url:hotelbank.jp/supply-pipeline/renovation-building-confirmation-200sqm-2025/
 url:hotelbank.jp/supply-pipeline/route-inn-grand-izumo-244rooms-supply-impact/
@@ -15233,6 +15286,7 @@ url:lodgingmagazine.com/hsmai-south-florida-names-michael-cheng-as-2025-hospital
 url:lodgingmagazine.com/hvmg-details-recent-growth-of-its-portfolio/
 url:lodgingmagazine.com/hyatt-announces-opening-of-new-hyatt-centric-hotel-in-st-louis-missouri/
 url:lodgingmagazine.com/hyatt-regency-orlando-announces-renovation/
+url:lodgingmagazine.com/ihg-reaches-1000-open-hotels-in-greater-china/
 url:lodgingmagazine.com/ihg-reports-q3-2026-trading-update/
 url:lodgingmagazine.com/ihgs-hotel-indigo-opens-200th-hotel/
 url:lodgingmagazine.com/inn-flow-announces-launch-of-essential-bi/
@@ -15930,6 +15984,7 @@ url:news.infoseek.co.jp/article/prtimes_000000605_000016467/
 url:news.infoseek.co.jp/article/prtimes_000000782_000052784/
 url:news.infoseek.co.jp/article/prtimes_000000894_000018265/
 url:news.infoseek.co.jp/article/prtimes_000000897_000018265/
+url:news.infoseek.co.jp/article/prtimes_000000905_000018265/
 url:news.infoseek.co.jp/article/prtimes_000001065_000055787/
 url:news.infoseek.co.jp/article/prtimes_000001374_000024246/
 url:news.infoseek.co.jp/article/prtimes_000001442_000024246/
@@ -16781,6 +16836,7 @@ url:news.yahoo.co.jp/articles/51ab49f8c637bdd78edf3a6892a767f24af4f479?source=rs
 url:news.yahoo.co.jp/articles/51f126599048458c7d4ba9ecc499e5176c305135?source=rss
 url:news.yahoo.co.jp/articles/51f98efaaa8ea940202643db53968b11b4aa409a?source=rss
 url:news.yahoo.co.jp/articles/52801e72531d1eac94dc0d19de632f91cab621ec
+url:news.yahoo.co.jp/articles/52815dd191d19c6e5e9b4781ddb0d46c85cdcfd7
 url:news.yahoo.co.jp/articles/52ab9af85d900999c47c9d0b70d792ee67becb5e?page=
 url:news.yahoo.co.jp/articles/53e48a865c2b37dbe0ca0dee4a91fe9d0ed0f773
 url:news.yahoo.co.jp/articles/53e81835752eaa902939b29f552493543268df83?source=rss
@@ -16817,6 +16873,7 @@ url:news.yahoo.co.jp/articles/580c4f751d25307906de22eefc969e6fe1ac3089
 url:news.yahoo.co.jp/articles/5811338d404184cd1cee8231182455c93e4b309d?source=
 url:news.yahoo.co.jp/articles/58766857013a16e1759c46539a85c0051685a51f
 url:news.yahoo.co.jp/articles/587f3f25054f50d4d6db48bdfd489dd4fdac3de1?source=rss
+url:news.yahoo.co.jp/articles/58d2eb2ecd4b9e79711327a829add89e333b8f76
 url:news.yahoo.co.jp/articles/58d38837daeaa9e829b45bb5093bea094cf6fbea
 url:news.yahoo.co.jp/articles/59a13a3c0859afda573279e3ec01abcc6d77d652
 url:news.yahoo.co.jp/articles/59ac14798d5296ab3090bf824addd946696767be
@@ -17093,6 +17150,7 @@ url:news.yahoo.co.jp/articles/96e3a1cc7856481499b55b9cc0ec99c17696bed9?source=rs
 url:news.yahoo.co.jp/articles/96e5eeb907c7a6b49a524326c89ff6b0189488c7?source=rss
 url:news.yahoo.co.jp/articles/97065b2b5080fd2f371bebcf681b3a7c75513d4d
 url:news.yahoo.co.jp/articles/970e5063ac2729edda697ce624f497760b7d4deb
+url:news.yahoo.co.jp/articles/97112b04f75351f75cd59e39280a6a9e121994d4?page=
 url:news.yahoo.co.jp/articles/9755296621a12c5f8b921bc2653e3d43bce7c690
 url:news.yahoo.co.jp/articles/9762e86d419aaabfbe871812d8ddc2a6973c0cb8
 url:news.yahoo.co.jp/articles/97a005ab9b4a1f0ff82b3a1251f94b902c9d0711
@@ -17214,6 +17272,7 @@ url:news.yahoo.co.jp/articles/b03e9803462585b35049cd95b0786b27db6d459e
 url:news.yahoo.co.jp/articles/b040d62b5993c165e455bb8b609cbea298ed113c
 url:news.yahoo.co.jp/articles/b0a5af8f60765f6ce8f4299c3fce0e7a644f2984
 url:news.yahoo.co.jp/articles/b11df6f25e71ee372bd1eacfd11dc1f932b75fcd
+url:news.yahoo.co.jp/articles/b13aa8b635b9960d4b5718fa050e26b80f3935c6
 url:news.yahoo.co.jp/articles/b1452c61434841bcc24ff89ba9200f34ecd0df5d
 url:news.yahoo.co.jp/articles/b14bfd04ac83e9d73b36afd4f82ed058a342fa8d
 url:news.yahoo.co.jp/articles/b14bfd04ac83e9d73b36afd4f82ed058a342fa8d?source=rss
@@ -17363,6 +17422,7 @@ url:news.yahoo.co.jp/articles/ccd14f5b5bd79555067380665233621771058daf
 url:news.yahoo.co.jp/articles/cce6ff551b8f48c61c480bddba818a4a181b391b
 url:news.yahoo.co.jp/articles/cd98c8d4a67b6219fd52eee1ede80afefc4eb8d8
 url:news.yahoo.co.jp/articles/cd9914f5c929eb811a10d1dcf671cff3b66584d9?source=rss
+url:news.yahoo.co.jp/articles/cda1f03392e0ff218efbfb5461d25678c2ed1d04
 url:news.yahoo.co.jp/articles/ce1de531eb4a1f1ee66bb89620c6b47d6c15dfc3?source=rss
 url:news.yahoo.co.jp/articles/ce34871212d6099ed1f827ce7569e82677981435?source=rss
 url:news.yahoo.co.jp/articles/cf0212acf95718851cbb7eb523f0c1ebb9842950?source=rss
@@ -17443,6 +17503,7 @@ url:news.yahoo.co.jp/articles/dafd74dec85b1e8b08492bf90c754885e987d302?source=rs
 url:news.yahoo.co.jp/articles/db23e1954f240ebaf66460f48292593706739dad
 url:news.yahoo.co.jp/articles/db6280e24f28d489e9b6d3f50154c01ae80e87f1
 url:news.yahoo.co.jp/articles/dbe96dbde76bca93958e5b7d6cae8546312af6f6
+url:news.yahoo.co.jp/articles/dc4f6e4364baca186cc06c1ecae18c4806975c33
 url:news.yahoo.co.jp/articles/dd207fe2697e2306496bcd1a2f55c6e2e16a76f1
 url:news.yahoo.co.jp/articles/dd298116f82650caedba012aae7c3d6bc17e9131
 url:news.yahoo.co.jp/articles/dd89e0ac70e4b23e3f807ecdf48c5943b6dee716
@@ -17649,6 +17710,7 @@ url:news.yahoo.co.jp/pickup/6594043?source=rss
 url:news.yahoo.co.jp/pickup/6594334
 url:news.yahoo.co.jp/pickup/6598878?source=rss
 url:news.yahoo.co.jp/pickup/6599153?source=rss
+url:news.yahoo.co.jp/profile/expert/comments/79d68e88-54aa-4e65-a7e1-ded5b9dfee3d
 url:news.yahoo.co.jp/profile/expert/comments/cbfa4b52-0c15-4c84-9af4-79e670c8ef3f
 url:news.yahoo.co.jp/search/?p=
 url:news.yahoo.co.jp/search?p=
@@ -17788,6 +17850,7 @@ url:nfm.nikkeibp.co.jp/atcl/news/21/00001/08912/
 url:nfm.nikkeibp.co.jp/atcl/news/21/00001/08920/
 url:nfm.nikkeibp.co.jp/atcl/news/21/00001/08965/
 url:nfm.nikkeibp.co.jp/atcl/news/21/00001/08969/
+url:nfm.nikkeibp.co.jp/atcl/news/21/00001/08972/
 url:nijigennomori.com/2026/11/22/godzilla-1266/
 url:nikkan-spa.jp/2184531
 url:nikkantb.com/service/494049/
@@ -17861,6 +17924,7 @@ url:prtimes.jp/main/html/rd/p/000000002.000190118.html
 url:prtimes.jp/main/html/rd/p/000000002.000190710.html
 url:prtimes.jp/main/html/rd/p/000000002.000190823.html
 url:prtimes.jp/main/html/rd/p/000000002.000192300.html
+url:prtimes.jp/main/html/rd/p/000000002.000194608.html
 url:prtimes.jp/main/html/rd/p/000000003.000080645.html
 url:prtimes.jp/main/html/rd/p/000000003.000148261.html
 url:prtimes.jp/main/html/rd/p/000000003.000164099.html
@@ -17999,6 +18063,7 @@ url:prtimes.jp/main/html/rd/p/000000037.000173933.html
 url:prtimes.jp/main/html/rd/p/000000039.000016835.html
 url:prtimes.jp/main/html/rd/p/000000039.000048738.html
 url:prtimes.jp/main/html/rd/p/000000039.000059713.html
+url:prtimes.jp/main/html/rd/p/000000040.000016835.html
 url:prtimes.jp/main/html/rd/p/000000040.000030127.html
 url:prtimes.jp/main/html/rd/p/000000040.000048029.html
 url:prtimes.jp/main/html/rd/p/000000040.000057642.html
@@ -18200,6 +18265,7 @@ url:prtimes.jp/main/html/rd/p/000000230.000031800.html
 url:prtimes.jp/main/html/rd/p/000000230.000111353.html
 url:prtimes.jp/main/html/rd/p/000000238.000033788.html
 url:prtimes.jp/main/html/rd/p/000000239.000015235.html
+url:prtimes.jp/main/html/rd/p/000000240.000011450.html
 url:prtimes.jp/main/html/rd/p/000000245.000034663.html
 url:prtimes.jp/main/html/rd/p/000000245.000112458.html
 url:prtimes.jp/main/html/rd/p/000000247.000015235.html
@@ -18685,6 +18751,7 @@ url:sky-budget.com/2026/11/01/japan-international-flight-nov2026/
 url:sky-budget.com/2026/11/12/ana-announces-first-sunrise-flight-for-new-years-day-2027/
 url:sky-budget.com/2026/11/20/emirates-ranked-no-1-in-time-magazines-worlds-best-airlines-2027-list/
 url:sky-budget.com/2026/11/22/ana-to-begin-rolling-out-a-new-wine-selection-starting-in-december/
+url:sky-budget.com/2026/12/01/japan-international-flight-dec2026/
 url:smart.shimotsuke.co.jp/articles/-/1365966
 url:smhn.info/202608-fire-boltt-boltt-smartphone-india-flipkart-evo-ace?amp=
 url:south65.jp/%E3%82%A2%E3%83%8A%E3%83%B3%E3%82%BF%E3%83%A9%E3%83%BB%E3%82%B5%E3%82%A4%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%81%8C%E5%85%A8%E9%9D%A2/amp/
@@ -18734,6 +18801,7 @@ url:sumida.goguynet.jp/2026/08/03/lawsonkamezawa/
 url:sumida.keizai.biz/headline/1985/
 url:t.co/1yONNjHUUm
 url:t.co/4fJXJ0pnVh
+url:t.co/Vq3TDge3mx
 url:t.co/usD3yL2F17
 url:tabetainjya.com/archives/cat_5/ldk-hiroshima/
 url:tabetainjya.com/archives/yamagata2/post_8323/
@@ -18781,6 +18849,7 @@ url:togetter.com/li/2774135
 url:tohkaishimpo.com/2026/06/19/520463/
 url:tokamachi.yukiguni.town/l-news/236047.html
 url:tokushima.goguynet.jp/2026/07/16/tomaru_hotel-o-punyotei/
+url:tokyobrief.com/jp/articles/japan-october-guest-nights-fall-4-8-percent-first-estimate
 url:tokyonewsmedia.com/archives/26247
 url:tokyonewsmedia.com/archives/26788
 url:tokyonewsmedia.com/archives/28314
@@ -19116,6 +19185,7 @@ url:travel.watch.impress.co.jp/docs/news/2158890.html
 url:travel.watch.impress.co.jp/docs/news/2159004.html
 url:travel.watch.impress.co.jp/docs/news/2159095.html
 url:travel.watch.impress.co.jp/docs/news/2159100.html
+url:travel.watch.impress.co.jp/docs/news/2160652.html
 url:trilltrill.jp/articles/4799678
 url:trilltrill.jp/articles/4831420
 url:trilltrill.jp/articles/4914292
@@ -19157,6 +19227,7 @@ url:txbiz.tv-tokyo.co.jp/readings/1131
 url:txbiz.tv-tokyo.co.jp/readings/2465
 url:txbiz.tv-tokyo.co.jp/wbs/news/post_343953
 url:txbiz.tv-tokyo.co.jp/wbs/news/post_350991
+url:txbiz.tv-tokyo.co.jp/wbs/oa/post_353449
 url:urayasu.keizai.biz/headline/459/
 url:ure.pia.co.jp/articles/-/3456500
 url:vague.style/post/435143/2
@@ -19889,6 +19960,7 @@ url:www.estie.jp/portal/article/07e6c4bd-dc37-4482-abce-038e50b76acf
 url:www.estie.jp/portal/article/61a5d441-1050-41e7-9543-50055394c7c2
 url:www.estie.jp/portal/article/85235a9c-4f1b-4665-acb9-3de1ba23b8df
 url:www.estie.jp/portal/article/95b92fd2-2d1a-42c7-b88f-3fbddd7bc6da
+url:www.estie.jp/portal/article/b9365b64-38de-468f-a773-0746e7a0a961
 url:www.estie.jp/portal/article/bbecd3e2-7768-48c9-a042-125f3490b5f8
 url:www.estie.jp/portal/article/d5662c09-0a6a-4997-8496-224cad8aace3
 url:www.estie.jp/portal/article/e072e7a5-de85-463b-82b1-2fbff4589cad
@@ -19940,6 +20012,7 @@ url:www.excite.co.jp/news/article/Prtimes_2026-10-01-1379-628/
 url:www.excite.co.jp/news/article/Prtimes_2026-10-22-41680-34/
 url:www.excite.co.jp/news/article/Prtimes_2026-10-30-135739-4/
 url:www.excite.co.jp/news/article/Prtimes_2026-11-24-103261-43/
+url:www.excite.co.jp/news/article/Prtimes_2026-12-01-24427-23/
 url:www.excite.co.jp/news/article/Spa_2184531/
 url:www.excite.co.jp/news/article/TBSNews_1443186902871441628/
 url:www.excite.co.jp/news/article/TBSNews_1461974727963984627/
@@ -20569,6 +20642,8 @@ url:www.hospitalitynet.org/news/4135723/hyatt-celebrate-10-years-of-me-and-all-h
 url:www.hospitalitynet.org/news/4135726/riu-hotels-resorts-rewards-its-top-agencies-in-the-united-states-and-canada-at-the-ninth-edition-of-the-riu-awards-in-playa-del-carmen
 url:www.hospitalitynet.org/news/4135742/new-hilton-openings-in-2027
 url:www.hospitalitynet.org/news/4135743/ihg-hotels-resorts-achieves-1000-hotel-milestone-in-greater-china
+url:www.hospitalitynet.org/news/4135750/worldhotels-gb-unveils-new-loyalty-programme
+url:www.hospitalitynet.org/news/4135753/amadeus-delphi-products-to-enhance-the-groups-events-experience-across-ihg-hotels-resorts-global-portfolio
 url:www.hospitalitynet.org/opinion/4132458/the-role-of-operational-luxury-in-hospitality
 url:www.hospitalitynet.org/opinion/4132482/azuma-brand-launch-signals-larger-hotel-category-trends
 url:www.hospitalitynet.org/opinion/4132494/five-trends-every-hotel-leader-needs-to-watch-in-2026
@@ -20728,6 +20803,7 @@ url:www.hospitalitynet.org/opinion/4135719/capital-options-in-hotel-and-mixed-us
 url:www.hospitalitynet.org/opinion/4135728/how-a-feasibility-study-stays-useful-after-opening
 url:www.hospitalitynet.org/opinion/4135729/the-technology-of-independent-luxury-why-small-luxury-hotels-of-the-world-likes-to-keep-things-simple
 url:www.hospitalitynet.org/opinion/4135740/hotel-commerce-in-2027-five-habits-to-drop
+url:www.hospitalitynet.org/opinion/4135754/lw-hospitality-advisors-lwha-q3-2026-major-us-hotel-sales-survey-lodging-sector-overview
 url:www.hospitalitynet.org/podcast/4134018/hotel-cross-selling-strategy-why-better-data-comes-first
 url:www.hospitalitynet.org/podcast/4134023/eivind-hjulstad-of-citybox-hotels-on-scandinavian-design-budget-done-right-and-why-the-middle-market-is-running-out-of-time
 url:www.hospitalitynet.org/podcast/4134415/niels-and-thijs-van-der-valk-of-baoase-on-family-hospitality-the-art-of-saying-yes-and-building-the-caribbeans-number-one-resort
@@ -21096,6 +21172,7 @@ url:www.kobe-np.co.jp/info/prtimes/202609/c132186_r18.shtml
 url:www.kobe-np.co.jp/info/prtimes/202610/c147007_r76.shtml
 url:www.kobe-np.co.jp/info/prtimes/202610/c177867_r152.shtml
 url:www.kobe-np.co.jp/info/prtimes/202611/c165726_r360.shtml
+url:www.kobe-np.co.jp/info/prtimes/202611/c180015_r169.shtml
 url:www.kobe-np.co.jp/news/awaji/202609/0020813755.shtml
 url:www.kobe-np.co.jp/news/economy/202607/0020544516.shtml
 url:www.kobe-np.co.jp/news/economy/202609/0020778854.shtml

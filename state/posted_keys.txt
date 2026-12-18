@@ -167,6 +167,7 @@ facility:0f8e64b76edb8115cdfd
 facility:0f8f531f7d1710a92077
 facility:0fb8d493a4ca21d9c073
 facility:0ff53917e7464b1f917c
+facility:100783fb2b561b086cda
 facility:104a1dd61ecbdb0e923d
 facility:10594aa9d19de492838f
 facility:10989e24ad0f4eeecb81
@@ -714,6 +715,7 @@ facility:3bf1b960b7a8c959cff1
 facility:3c1084a540269817195d
 facility:3c1348b6264f79337671
 facility:3c28467b5ea6bfdfe57b
+facility:3c31a589a901dc13aabe
 facility:3c353ad8006d14636b83
 facility:3c583c465ca3207c735c
 facility:3c695c211a46ef7de6e6
@@ -895,6 +897,7 @@ facility:4d25461b04be02c3471e
 facility:4d33296b2b2c374c58b7
 facility:4d4bda2720dc634fafd6
 facility:4d63de0fe4c4c401dd18
+facility:4d6e7439c61271361bee
 facility:4d81630742ca24453fc4
 facility:4d9d86583205373a6d14
 facility:4da4f55369acf8603403
@@ -1709,6 +1712,7 @@ facility:8dfd3091174e6f19b116
 facility:8e07281646b3d58a71d4
 facility:8e0c55c85b470fa27091
 facility:8e2894705eaf8d7964bc
+facility:8e2ed0bbabd8dd86a584
 facility:8e3b3ce82d016caf86f5
 facility:8e488f8b3882543cd6a6
 facility:8e4ac4c19934ecae9b22
@@ -1875,6 +1879,7 @@ facility:9bbfa4bf4545f75ccff6
 facility:9bcd0a0246e92be11512
 facility:9bd3e7188ad27e3f9605
 facility:9be2e1f5d345d0cc8a1f
+facility:9bffc4cc0e0685e7b797
 facility:9c1064e48cdeefbc2f96
 facility:9c10ddb0a0b4cf38d37a
 facility:9c27a7605837ded11eca
@@ -2292,6 +2297,7 @@ facility:bc99b7cee49638ec82ad
 facility:bcaedea4fb12d7836e6e
 facility:bce4a0848f751d906bf8
 facility:bcf4d5a5abc20b47bdee
+facility:bd0eeb5b21043b98aaa0
 facility:bd103ebca99a0853f3dc
 facility:bd290b08fe63e2c9aae4
 facility:bd3ec727c3e291eacca9
@@ -3068,6 +3074,7 @@ title:000cef1bdb65232fb85f
 title:000fb729ba09ebe17cb1
 title:00166a7caa1933046dac
 title:001e7c7b686d1cbd02ba
+title:001f1db2964fbb0d6828
 title:0021a259a03fa206b8a5
 title:002396d9da68aef36c94
 title:0028fdb7d26e289e44cd
@@ -3466,6 +3473,7 @@ title:085a6e2eebc3c7b76e67
 title:085a6fe82a6be3d47742
 title:085cbb4bcff2a9a5053c
 title:086410c78780b9c6a69a
+title:0868a701b316f7817a93
 title:08747ddd5294598a67b2
 title:087aae3d17a61641c6b2
 title:0881bd6566139ebb2ee0
@@ -3737,6 +3745,7 @@ title:0e72e02007dd9ef80cd6
 title:0e73ffe0b93c46714609
 title:0e78146e2462de0f28cd
 title:0e7e6122d560c4c34d82
+title:0e8376cae9e5e0a8ec79
 title:0e85bca3acf221634b99
 title:0e89f15711b25355d793
 title:0e8e3e41ac83e10eb260
@@ -3859,6 +3868,7 @@ title:10c7050ac0fe28939292
 title:10c8a840bd960700b133
 title:10c90ebda1f29df5672f
 title:10cb6498699b40dc1866
+title:10d4ac7ee006f7b998a4
 title:10db0f6778bcb4e4658f
 title:10e174617e7326e2b45e
 title:10e48d0d29f40dc3a49a
@@ -4398,6 +4408,7 @@ title:1bc664a09c372f522187
 title:1bcf15defa3b9a5784bc
 title:1bd3c6b7c6e7d0812ce4
 title:1be1fc590c0e93cf3064
+title:1be3337fa8d9218d5664
 title:1bf535b00f257705bd3d
 title:1bf9b520d343a4a5c061
 title:1bfea26090eb14c0e75c
@@ -4500,6 +4511,7 @@ title:1dc7a8598789f3bbb323
 title:1dd359ce72c0d4f76166
 title:1dd9a4ddd1348efa6c80
 title:1ddeba1a51d6ebb6e41b
+title:1de6b29be2ed42d74057
 title:1de889adb84cfec3df7e
 title:1de91612ba12ee7fa7a5
 title:1deaf7cc887a47338822
@@ -5106,6 +5118,7 @@ title:2942a1859ec5e6cdc2cd
 title:29461c2d826fdcb56fd6
 title:29482e339dfefaf348f6
 title:29577e2d146dcb652f5f
+title:296144b5bf08d617cd3a
 title:296309cef04f63d15e22
 title:2965275c49706f1745be
 title:29790173d058b2f41b3b
@@ -5299,6 +5312,7 @@ title:2d6a10f9b5bbc25f7fc5
 title:2d71095df13ab8df977c
 title:2d7f478521f9b2e24765
 title:2d81853fa175769c212e
+title:2d845176267dfed8b331
 title:2d8a7b0fe5e7e35e58e2
 title:2d8c5b3f35b053504d9a
 title:2d904e98b74540503e29
@@ -5357,6 +5371,7 @@ title:2ea3434ef13e1d886e99
 title:2eb14c30522482c730ac
 title:2eb63f50c3cbde58dee2
 title:2eba5995d98c334d6c82
+title:2ebdf8bf841de324e53e
 title:2ebfbcc4fc8965d91b13
 title:2ec22f685072870249b2
 title:2ec6d5e62e4ea4d715d4
@@ -6373,6 +6388,7 @@ title:437c333e4ba80887f434
 title:437ccf7847040ea6cc62
 title:4384ab646e6babe462d5
 title:438de74d6445408a6948
+title:438fea7a1d0270732cf4
 title:4395e4c9a2908002bf96
 title:439780cf0d2bad9d3024
 title:43a6ad58567212d4c38a
@@ -6590,6 +6606,7 @@ title:47adc5dbbcc06576705d
 title:47b7ca1e0818f5ba7645
 title:47b8388f199cc254dc72
 title:47b977c4de60b86d6978
+title:47bd0b3917b8a9c51678
 title:47bd3929ed50e891966f
 title:47c3743a7fc5410984bc
 title:47c3818e09019d846003
@@ -7008,6 +7025,7 @@ title:5057e59b720743174f02
 title:5058777f8284da935ce8
 title:5068fbc168905e132979
 title:506924225210dc9e5b77
+title:506f8a18ec1a58272fbc
 title:5074b1505ad66e4cbe9e
 title:5076b4058e86659d7a58
 title:507dd1271e19b2c85fca
@@ -7842,6 +7860,7 @@ title:6118238dfec0f6121278
 title:61231cf29034ceb7af0b
 title:612a3b9cbc9bb15362cb
 title:61391770ad77c2d12958
+title:613e9e67376f4f876e5e
 title:6142d553f20ea8725b58
 title:614312dc3980aa065ae4
 title:6147353f7e0e685e2472
@@ -9223,6 +9242,7 @@ title:7d2ecb4c9899aa4e1201
 title:7d3514e96ec875d18dd9
 title:7d36e7f00a529f70db1c
 title:7d379e7262deafbbbc7d
+title:7d3cc5b476112e3c6744
 title:7d4058f67fc98e1fc14a
 title:7d46446b5a09527000ff
 title:7d4721b7ef36099e0889
@@ -9594,6 +9614,7 @@ title:84a5ffcb9f6f8b5e0755
 title:84a69cc8a4de08ceea64
 title:84aa5c8c71413115f435
 title:84ac1c48891d824cd0e3
+title:84adc05eda61879c7fdc
 title:84b9bee8a23a75a86709
 title:84bc77032a863043b85c
 title:84c47eede867ad36ac2a
@@ -10097,6 +10118,7 @@ title:8dd626bc46a92bba4209
 title:8dd6e4de031c14ca2777
 title:8de144b986cbf39309c0
 title:8de2849c25613829e116
+title:8de38821f9ab81cbb9b9
 title:8de6a5696044befd6c34
 title:8dedbf5fd39e287f7510
 title:8dee392202fab24e8649
@@ -10560,6 +10582,7 @@ title:970cdcbeeca740aa0778
 title:9713b51aebba202a9088
 title:971980fccc8ed237ec2b
 title:971a4d324026f7785b3c
+title:972a7e55bd55fbe92df9
 title:972cfbc2b8c0666705a7
 title:9730fc5ff231b5732c0c
 title:973f871e90bf16ed53d9
@@ -12130,6 +12153,7 @@ title:b669a2eac432d9b7ddde
 title:b66b84eb2b551b6e27b9
 title:b67f220fecba0c2b207a
 title:b683daeea1e17cdcbd93
+title:b688051454eac70be7d2
 title:b68cd4158b7dd5b52207
 title:b69ed039067b980ca4f8
 title:b69f79a060f2bf4cfe53
@@ -13233,6 +13257,7 @@ title:cc608063162da4aafbe9
 title:cc66ceea891ff934b681
 title:cc67b34b49562e673a36
 title:cc6dee71d6eba3d5c576
+title:cc74e9656d579974270f
 title:cc792957fbece01c05b1
 title:cc82022107754676d2cd
 title:cc82d2c5f3419ea26c15
@@ -13443,6 +13468,7 @@ title:d05b01cf4a31f3076bed
 title:d05bb24ed4374344ad0f
 title:d0609def72562cbd4103
 title:d0618b8d6558a058e573
+title:d0691463d30be8086f43
 title:d06d08884dc1e2be8869
 title:d06e09e75a8591e4f639
 title:d06fdfc6431fb8750489
@@ -13658,12 +13684,14 @@ title:d48aa146d0a70d8c4d5a
 title:d4941d99c74104ad8cc3
 title:d49538d05d0632f0d7e1
 title:d498351a7b2c2ae78abe
+title:d49d76b572fd2461a422
 title:d4a844bc05aa3e334118
 title:d4ab100a7a7435b42b56
 title:d4ae8bceffbf607b989e
 title:d4c59cf6ad8874886046
 title:d4c5c0cab590130cd4b0
 title:d4c6422b98232b3add3c
+title:d4cb1dc6fd51d19b9937
 title:d4d19c481a8c99f77cbb
 title:d4d3eedf1978a38ef9a1
 title:d4d652d3af10f1192028
@@ -14942,6 +14970,7 @@ title:eef06b0e7ecb52bc847a
 title:eef7333446699a5f3eee
 title:eefcf02c7d0dd7ea367a
 title:ef00b8d06d9194812408
+title:ef02f24408af68fbd75f
 title:ef0a7a75d51e94607b75
 title:ef14942d78d09962b929
 title:ef15f9553a14fb4efe3c
@@ -15040,6 +15069,7 @@ title:f1052919d42318545678
 title:f1077bf7f5090d2f1159
 title:f120b6a01703e5f46c9b
 title:f125f1243bbf413e442e
+title:f12772442cc8ad8bf306
 title:f12a2b5c80fe208b33b7
 title:f135f18f7b58026d3195
 title:f13ceef8f8a05d521ef7
@@ -15056,6 +15086,7 @@ title:f189a34ea13f9f40345b
 title:f18a7c5d73d0d53301f2
 title:f18c1c2a831074bd8e11
 title:f190b3b2757eb631e1ac
+title:f190cdff1eaaa99d2825
 title:f194d9c970068c32c18c
 title:f198a159274580898c36
 title:f199996410ea26b577d7
@@ -15111,6 +15142,7 @@ title:f2a1f7ff3f432a9f6591
 title:f2a572e5e5f453db3bf3
 title:f2a68a8543fc686ac3cf
 title:f2af8350e1e46eaaea3b
+title:f2b5019704526dcd030d
 title:f2b5cb5be7f4d8060a7a
 title:f2b6a927549d9c516446
 title:f2b85b4d56fe3ee4af99
@@ -15146,6 +15178,7 @@ title:f36c9acd9d66eb656f81
 title:f36f97fcccfb8271f410
 title:f3762d862b0214870d9e
 title:f377c99d2c5f2a2a30ce
+title:f37c0adaf52d9c92af3f
 title:f3825d4f83475ff6d8ff
 title:f38d2d5cfdcf89c84687
 title:f3931a18025765e752ee
@@ -15713,6 +15746,7 @@ title:ffb0a7ba58f5ea82da11
 title:ffb7eb06e1cbcdca96ab
 title:ffb86bab3ef6d5c8fe04
 title:ffbbbc847b44fad1b41e
+title:ffbddad969e98b5f324b
 title:ffc8aec468ef88c80558
 title:ffca33292279b9add2c4
 title:ffd26b937a4ecc8e845c
@@ -15762,6 +15796,7 @@ topic:01f90cb07710012ac697
 topic:020730f96e79986e61dd
 topic:021c0431bd8f1beac486
 topic:02323d1e096122dbe1f9
+topic:0232b874c5011f35d5b4
 topic:025530a70bf3eeb90cff
 topic:02579f0c97e64bf7be02
 topic:025b7daeb5250e1181ca
@@ -15952,6 +15987,7 @@ topic:0faf1fa2216be9f24aac
 topic:0fb8d493a4ca21d9c073
 topic:0fdc9cc3c87d6cc645e8
 topic:0ff53917e7464b1f917c
+topic:100783fb2b561b086cda
 topic:103d2651d6e98ef04e3d
 topic:104a1dd61ecbdb0e923d
 topic:10594aa9d19de492838f
@@ -16649,6 +16685,7 @@ topic:3bf0e6da49983ba5ead1
 topic:3bf1b960b7a8c959cff1
 topic:3c1348b6264f79337671
 topic:3c28467b5ea6bfdfe57b
+topic:3c31a589a901dc13aabe
 topic:3c353ad8006d14636b83
 topic:3c583c465ca3207c735c
 topic:3c677d6dc317058c990e
@@ -16885,6 +16922,7 @@ topic:4d33296b2b2c374c58b7
 topic:4d4bda2720dc634fafd6
 topic:4d5f833bc468c4a4eb46
 topic:4d63de0fe4c4c401dd18
+topic:4d6e7439c61271361bee
 topic:4d81630742ca24453fc4
 topic:4d9d86583205373a6d14
 topic:4da4f55369acf8603403
@@ -17833,6 +17871,7 @@ topic:8854d852ab47d5b9ac5b
 topic:88655b7756bf4378402d
 topic:886e7a6570ae6a803bf5
 topic:887894dbdc336182a339
+topic:8878a686aae6d917bf0f
 topic:8890f8c0e05338633f9b
 topic:889967f1d01fe4afb403
 topic:889afa1b354fe808cdef
@@ -17927,6 +17966,7 @@ topic:8e07281646b3d58a71d4
 topic:8e0c55c85b470fa27091
 topic:8e2784a1a24edce23553
 topic:8e2894705eaf8d7964bc
+topic:8e2ed0bbabd8dd86a584
 topic:8e3b3ce82d016caf86f5
 topic:8e4772f400ea8f87b18e
 topic:8e488f8b3882543cd6a6
@@ -18141,6 +18181,7 @@ topic:9bc9a812ed5b7eb59347
 topic:9bcd0a0246e92be11512
 topic:9bd3e7188ad27e3f9605
 topic:9be2e1f5d345d0cc8a1f
+topic:9bffc4cc0e0685e7b797
 topic:9c1064e48cdeefbc2f96
 topic:9c10ddb0a0b4cf38d37a
 topic:9c24e38cec88d9a85eaa
@@ -18682,6 +18723,7 @@ topic:bce37d978ccfcf3323b5
 topic:bce4a0848f751d906bf8
 topic:bcf4d5a5abc20b47bdee
 topic:bcfed6dfc7e8c976fb8c
+topic:bd0eeb5b21043b98aaa0
 topic:bd103ebca99a0853f3dc
 topic:bd13134cbf5274d8d804
 topic:bd290b08fe63e2c9aae4
@@ -18955,6 +18997,7 @@ topic:ce654cbdf6290e8692b7
 topic:ce65d30804e7b11685d7
 topic:ce6a5781805473fdcac5
 topic:ce7e1975af7c49fc3308
+topic:ce8a9529a3613951ad8e
 topic:ce8ea29df13f3b20944a
 topic:ce946eea94f5e5810294
 topic:ceb0cf3d5c1f57b96824
@@ -20890,6 +20933,7 @@ url:hotelbank.jp/investment/hotel-room-count-band-adr-inventory-absorption-2026/
 url:hotelbank.jp/investment/hotel-room-quietness-review-top100-inner-window-door-capex-adr-ratio-2026/
 url:hotelbank.jp/investment/hotel-room-tv-review-top100-replacement-capex-per-room-2026/
 url:hotelbank.jp/investment/hotel-room-wifi-upgrade-cost-per-room-review-top100-payback-2026/
+url:hotelbank.jp/investment/hotel-sales-ranking-japan-reit-disclosed-revenue-by-property-2026/
 url:hotelbank.jp/investment/hotel-self-checkin-kiosk-cost-per-room-checkin-wait-review-top100-2026/
 url:hotelbank.jp/investment/hotel-site-disaster-risk-4th-axis-bcp-capex-2026/
 url:hotelbank.jp/investment/hotel-site-high-rise-ordinance-timeline-2026/
@@ -21301,6 +21345,7 @@ url:hotelbank.jp/supply-pipeline/courtyard-marriott-shin-yokohama-dec-18-2026-20
 url:hotelbank.jp/supply-pipeline/foreign-chain-hotel-pipeline-2026-2031-15-hotels-2709-rooms/
 url:hotelbank.jp/supply-pipeline/frontless-small-lodging-new-supply-2026/
 url:hotelbank.jp/supply-pipeline/fuji-area-new-hotel-openings-142-facilities-984-rooms-kawaguchiko-gotemba-2026/
+url:hotelbank.jp/supply-pipeline/grand-hostel-ldk-hiroshima-opening-2026-12-15-41-rooms-259-guests-station-1km-per-person-price/
 url:hotelbank.jp/supply-pipeline/hakata-ekimae-3chome-jr-kyushu-hotel-150-rooms-2028-supply-adr/
 url:hotelbank.jp/supply-pipeline/hakone-gora-mori-trust-wakan-lilt-same-day-two-formats-naka-gora-1km-price-bands-2026-11/
 url:hotelbank.jp/supply-pipeline/hiroshima-sapporo-hotel-pipeline-2026-2029/
@@ -21645,6 +21690,7 @@ url:kyobashi.keizai.biz/gpnews/1732751/
 url:kyodonewsprwire.jp/release/202607021905
 url:kyodonewsprwire.jp/release/202607031963
 url:kyodonewsprwire.jp/release/202611130133
+url:kyodonewsprwire.jp/release/202612172602
 url:kyotango.keizai.biz/headline/178/
 url:kzoohawaii.com/hawaii-news/post-34271/amp/
 url:lalalausa.com/archives/83481
@@ -22180,6 +22226,7 @@ url:news.dellows.jp/1688297/
 url:news.dellows.jp/1692072/
 url:news.dellows.jp/1692078/
 url:news.dellows.jp/1692437/
+url:news.dellows.jp/1749795/
 url:news.dellows.jp/638678/?from=
 url:news.dellows.jp/725371/?from=
 url:news.dellows.jp/743468/?from=
@@ -22221,6 +22268,7 @@ url:news.google.com/rss/articles/CBMiVkFVX3lxTE94OU5ocDg1b1VjQU5SM3ZZd0JuNnFtbmZ
 url:news.google.com/rss/articles/CBMiVkFVX3lxTE9TTEVnTkxMc2VtQ3Uydk0wUmRjN0lsT1VGWlBER0hCOWhXRjdUbzZxUy1UTjFPSEZxUVhBdFNYSjNJSWltSnEtNmtHWlowaExVUmRZbTln?oc=5
 url:news.google.com/rss/articles/CBMiVkFVX3lxTFA0SGdZNlRpdTRrV1daN2ZIS1VHWXVGQ3UwczRoS1Q5V082cEF2YVNTbWdER2tLWGpMNW5aRVMyMnRrQWVtdmVkY2Zweks3TE9uUjZCS2VR?oc=5
 url:news.google.com/rss/articles/CBMiVkFVX3lxTFBzWWU1ejBmZHdXQ1UwaG5zaHFwM1p2SFlWaE9kU1RLT2tCYkQ0QWQ2NUg4Y0hGM1FhSUdVbS1oN09IX0t5OVZjcU8xQVo0WTdMcmtVekd3?oc=5
+url:news.google.com/rss/articles/CBMiW0FVX3lxTE50aThSemotQV9laHpQYWd3akhTTWQ3QUpmdHNVa2ZuVVVURlNDakw0dXlac09OeG9XdkhHR1lZbkdUdEVFbDVkSzB3TzdOdGdKZV9qSU5KcVBOOTg?oc=5
 url:news.google.com/rss/articles/CBMiW0FVX3lxTE9SenhfT3FUYjNZNlpzN0tSdEFyUDRCRDdwWVBqZEFJV1FIQ3hSOUwwbHphOURnUFplbzdWQ05mV0Z3cEloa1V3Z2FHNEVrcTZMRVYtdjJ5M1gtbUk?oc=5
 url:news.google.com/rss/articles/CBMiWEFVX3lxTE8xMWxOa2pPcUtZbzRGN29ERzZxdWFwZzkyanlnRjFmdTFZWU44TmR3QzdGRjZ6REdtZVBWYl9meDU5VkZIRVgzcW9lY2NVNERQdHVuRFhnUWQ?oc=5
 url:news.google.com/rss/articles/CBMiWEFVX3lxTE9lXzdTT0hHVWJYaWJYQlVid3VESmZFT2JXTXAzcTc1b0stSWdxWFBNZ1pWb1c2LXd4QUR1eFcwQ2oyeVlabFJyeUhsVW5NZzF2MVNDXy1pZ0k?oc=5
@@ -22237,7 +22285,9 @@ url:news.google.com/rss/articles/CBMiXkFVX3lxTE9kTFFWODFoMElMdk8xNWI2QmZMdW1YWm1
 url:news.google.com/rss/articles/CBMiY0FVX3lxTE1aSk9zNFc4ZW9MeWg4UHo4VWl4cXN5STJHaUphRDN5UEVkWmJTMXVYa3c2T3ZiLU1lZzJ5ZFJXNXV4cmJBcnFUb0dpdGFxR2FFeHZ4ZURieHl6UGFvVzlhZHI0OA?oc=5
 url:news.google.com/rss/articles/CBMiYEFVX3lxTE9HVHpPR1JybkhrZVpIaUxMTUpxMHdMYzdvc0JPWDJQdmFvRTFkYzlnYkZ3OHNzLXF3dXVhTW9jS0o4dURpMFREdnFCa0I3bV9DRGNXRlBWM3ozNy1fMXZ1Zw?oc=5
 url:news.google.com/rss/articles/CBMiYkFVX3lxTE1YUHl4clJVdGx6QUtUcTR4UUhvM2t6QWR5TEluOGdQNV9VaEJEYzdRRzRVTTdNb2tJVmpkbTlVbE9IY21oeUdMUTFid0xDN0xmQWN5ZmJKM1c2WE1IWE1KakF3?oc=5
+url:news.google.com/rss/articles/CBMiYkFVX3lxTE55cklrUm9pdWozY3dQRWpiYTdyVWViUkdaUHdvc3ZiRWR3UjA2dF9fSHE0aVdTNWM3Qkl3cnJKT0oybG5CRFphbWhnNFJFVVROamlBd3pKak90ZS1hS0czckxn?oc=5
 url:news.google.com/rss/articles/CBMiYkFVX3lxTE5JX0UzcXo0M09xMHVlQW1zX3FrYjhRRERqa1BvOVlqTC1LWnlHeURNTWpiVElmZUpYU0k1bWViRTBOMzhOVWd3S0wwZ09sRkNqUUhuS0gzNmJiVEZLV0FPdXFB?oc=5
+url:news.google.com/rss/articles/CBMiYkFVX3lxTE5tMFFkT1VHT1F6NjM5VnM5eVFJTjVNU2xyUUx2OTB1UFc3SmFoQ0g2VTB3Wk5ySnVNdl9sallXX1hjemJqVTFiNnRHWEhFWkJnT2JuTUtPR01yeEo0VHBPeGtR?oc=5
 url:news.google.com/rss/articles/CBMiYkFVX3lxTE9JNUd5UHhKSmI1UzVPdVJLNFFIcWdneUI3ajZGX2tSVTNEa05wN1JsQzFVTndKZ0xWRmdtVC1oOEdNWUdPb0hGSEVXUXBQMEtiWDB1SElXN2p0bVJ1MzhueEh3?oc=5
 url:news.google.com/rss/articles/CBMiZ0FVX3lxTE5kYnFjRklvLXB6ODVxN3ZhRHBxaGFqbm16MmZiVl81aktncTdrU2ozNmlnbUhwNjFsZml3djlwLTFjY3JXdkREUXFnNll6M0VNSTV1TUJRbklpMEVmUVBWejRjY1FTU2c?oc=5
 url:news.google.com/rss/articles/CBMiZ0FVX3lxTFBMQlVHR0hGUElxLVpFRWptbTFRa0kwV3J2TFQzVkNwU0FUMWZwZmlYMDhiOGg3VU9zbTZnQXBmYWVHM3c4aDlfb3NSV1NXMDBnUmtSeG51WEdWQ2NMYk16WURoNHQ1Smc?oc=5
@@ -22246,6 +22296,7 @@ url:news.google.com/rss/articles/CBMiZkFVX3lxTE9LT0RpYmpBMDFoUVFKNnpESUdGM0VSTmd
 url:news.google.com/rss/articles/CBMiaEFVX3lxTE1MWW1PRGVmM3JKbm42bHAxSlROb1lxUTZfNEJuQ1BwOEw4cU5EcFE1RUdmSTR1T3ZlV19QSmVvbzFZemQwYldCRnRrcEwwdTNQb183aVh3OFI5OGVIbVFsN3I5Zm5sVUhW?oc=5
 url:news.google.com/rss/articles/CBMiaEFVX3lxTE8wbFp6YUVzSm42aldJYmhBdjZpdUdDVC1DYXpyNzNTVmlGeGVpTXFqOU40T0FhRlp0LVlwSFhoek4tcGpOTVRCX0o0OUtzOF9RemMyUDZOVU8yWk4xRzFHaGR1Q1ZtMjNi?oc=5
 url:news.google.com/rss/articles/CBMiakFVX3lxTE16WDd3SjY3OTBsaUdqWlhaNkliZm1nWlpKNVFkX2VweVhJeXpERzR6Z01zc3BTeHhkN0ZFLTN0NHEtLWQ5WUZxQmlpZGVtd3BXVkFsVnlTZ0VhNGJRWGtIdDNseFowMlRQWWc?oc=5
+url:news.google.com/rss/articles/CBMiakFVX3lxTE4zbXVTNEFFUGJobkVQWGtMbjdNU3N5RHg3YTdFbkFLUHZqRFgzNnB4SnEyQXBPQTJMajNBQWJQVk9QTTliMGRCbVNMemJ4TEtzSExMWkFrdjNYd1N3QW9sWVkzbTR1VnN5MVE?oc=5
 url:news.google.com/rss/articles/CBMiakFVX3lxTE5EdFFSQnRuWWxaSGhGTGNrZDJMX0hiT0pHTTMyTmdxaktPN3ZsOGdEY1A4bzJieXNWUk1ETGFkYVpZenpSX2lzS1FkeWVOeWdjYWd2RmtSYkxtUVFwdnFuUUtZbVpPQjF5LVE?oc=5
 url:news.google.com/rss/articles/CBMiakFVX3lxTE5MSktwbTR0b1JZbkVUZjRxMWdpazdiUl93ZEZRRkYtNFVBR0dDTy1scmUtNm5qc2JhYkpVUENnSzlnWEFGSkhaTFJfOTM3bGZXSzhkb3hfY1lxY3BXYVZ5MFVQendoMGVRT0E?oc=5
 url:news.google.com/rss/articles/CBMiakFVX3lxTE5ONjZ6SWZWWDkxZy1hS3BVSG9iNDVFTEF1eVQ4Vy02blc1aFZ4TEhuQzBXanpBWG51cFQxYzdqdkcwOHB3RzY2ZzEySTlhcDFBTExyNGhxb2VMZVEzdzFhaVNZYS0wNFJCRlE?oc=5
@@ -22270,6 +22321,7 @@ url:news.google.com/rss/articles/CBMif0FVX3lxTE1KVi1qbTdhS0UwV0VqcVZSZk13UnhpanN
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1KcHdmQjJobElzMkw5WlpfeGF0NTI3enA1Rzl1MHZlT1lYa0JJbmo3S0NMSGYxX0thV1ZkQTRJTFR0QmRZa1F1YlBhUW5mZWhlMnlBNlAxZXVSejVMVmFNUW1UUE5XQTJzeHY3SG01a3lzVWlyQ0VOYTJab09RUjg?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1LUzdTQ2VwcmJYdmtqazM3Wkc1bWNtaU01SVBQV2FybEpTSnREdTlJc3lTOGtCeWRUY3hDYnVfS1Jla0ZmUmE5UlJJT1BVbHkxYU1QbkNXeFZiRHB2T2pzLTRGb3B4RzE4Slg1LTNFMFo0YmYwLUdFR1dHN2ZkT2M?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1LZEtSUFgyRTc3amZJMWhRamhyVjBDTkhBcmVDZUVFRHltRnNNOS0tMnRCdHFqdFNLSkJMd1R5aF9ETmF2eGFOYzJWVWZvbGlWdlFmVXpKcnBNRVpZbl9iZWNYeExqd1piVkNsTFBfUFloWXN3RURWSWlJc0hxNE0?oc=5
+url:news.google.com/rss/articles/CBMif0FVX3lxTE1MbEtSc2ZvbTQ0bDVoeERSU2ZoOHFVUjdkS0VNeVhSZ0FUaE9XWXNKQ0JZYmc1ejc0NWpneUNraEI0aDZaeWc5WkhVTUM2Y1F6U0lzVXpjOHBJUzQ3WjF6TnBSVWhKVDZCcmF0TW5Ub1JNYUlKMVM0a1hQMS1TYWM?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1QYjJHbGMtQU5vNUxIQjdqVGlueHhRbW4yZGd6V3I4V3ZoZk1CWFpVUDJmU3g3MTlpaTQ1LThEeDZUb2R6VFpWVUlhUnhjRU8yMmU1ZUdTcS1HTXVfNkI1RlExTFAtNXZxYW5Jd2VvbVJkbTctemtMai1TZHoxWmM?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1fS1k0Y2hJZ2Vlanp4emg0bjlZWFBSNkhJZV9pSEwwVmVZcHdvdzJsbTl1enpuMk1sSElqNkJnZDNRc1U1Q3Y2V0h6dlowT2VvWUxOUkg1b2UtOE9rVmlzb3duWG0wUDVNcVpqWnhJb0FoaDZNTnhjZVh5eElnajA?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE1hWVNsQ0QyZHZ3bWxqbFc5UnU4cWRhV25ZelZQREhCLXhiTUdra1lLcEt5eDk2bnB6TnIzbmJobmJ0S3lmUUJRWkctT21mc3VUek9WNURsQm9qdERMY2Y0ZE5UM2tGbHFXYWNRZjlYN0ZMS1VodU15MnlVN3JZdUk?oc=5
@@ -22288,10 +22340,12 @@ url:news.google.com/rss/articles/CBMif0FVX3lxTE5OczR4Qm1nYThNVWVfZWxublgwOGdIQzI
 url:news.google.com/rss/articles/CBMif0FVX3lxTE5RRWZrenJaSHcxeTRkcDhZZXJRU1paN000NEFUaV9yZTd4TU5CbVk3aVpHQ0dFOXo4YXoxN2tYcFlMRW12cURRWkNBdkVwRVNhYmFvODl6U1FIV3MxTjVydHlOazZGdlIzNmFPUHM3S3FMYXNuSWtPSFJrV1cwXzA?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE5TMnVpT0ZvcE1PTk5ieTdnQzFIemxoYzk0OVNTNU5hR1JJcjJSUy16STladGpJaGtROFVzY1NOU0VWYzk1VHVoN3d1WmpOQ0tvdEVleDJ0dmt6c2xVVUUxNDZRNXV0UjBualp0RlNGWUZ2ZHE0bDZ1c1VuMi1KNWM?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE5VZUh1UjdYT2otYWV2NnExUTk0SVJvNTZ2a1ZRblhqQmI5dEtub3ZFSVVzZmpDZFoySERNblA5WjdUUmRveWpqaThHXzJoY0lpd2o2U1MwQjBtNzFRTmkzZlE1RFM4dFlOWFJRLW1kZWVHZVYwVTZhb2dMTlZEMTA?oc=5
+url:news.google.com/rss/articles/CBMif0FVX3lxTE5lWVpzMVdQdzRfTHJiOEJic2sxNTUtT2F1SFFBMnVwOGptamRfcHZVMEQxVlZUTW10OUhYTHVMYUhaY3Z1UlJncTYtUWVrbVRtX25mZDNYeXN2Ui0xd3NWdWZoYUNkcVVjeU52SDl5T1c3QVVoS3J3cU90WXF1bDg?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE5leU5LZTRUWWo1S3QtY2ctSEhidi10SzBOUndmSUtPWENRSm5sdnhRVFRNUEhuM3M2ckItRlRNd2hJX2JYWHpRQVc1czVKT21LN3kyeGVVaFZzTDlZc3NMbEswR01fTWdqTEFKdkRMbE5vZmM1QjRuVXU3dmhNUkk?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE5uQWY0VU9uN3p4QmJRUnd0Ym5WWVZzTDJVS0ZGS1pGNkk2blZTdVdLMmw5dGRsLUxDc3V4WmhiNHZldTU0REpHZkFtLVlST09nRmhjNGpLT1ZJSGxoQi16SngwTmhpMlgzVXpOajdyeFB1NVRJNTBTYjBHQmdtc00?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE83T2hUVkl1YldBWVdDTHRaQVlpSkpnRzZEdGtSVUoxUUdLSEsyYmRYVHVjSnFMMTZicWRHZ3VWWkp4MXhfVk1nWDBjY3ZwWFVlYTVKWXNXd3BEQlNUU193dFJzS19HQ3dqYUE2bW1Eak5Xc3dRQnFBQ0hrY3dXQ2s?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE83bWx5QzI0ZGMyRWRHNjVZYnpWalZWVlk5WEVrVkFtRGliSGdqQVhrUkFsWmx4eDJUdW84OTBlb1dGVVJiU3RYWmpHc0wzaWVhQmQzcGQ5NUdjVUdsNnVFV1lscFlmWEV2LUpyOHUxZFFIUlB2cDZiUVhLT2tSLVE?oc=5
+url:news.google.com/rss/articles/CBMif0FVX3lxTE84Wjl6TURKb2ItcERRZGF2REhXWi1DTU0tYW5hanI4Xy03dkVnSzNlWHNfUmpfYXVtQk9Ob1ZJVmNXU1gzYnlXS05BTXFxZWxYT3I1TEg0VUk4Z18tMHBtQkk2Z05hX2xQeXNWNmxHSUpFLTlJUWxxeEtBNzJhZW8?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE8zTS1OdGliUHk3ci1EejVBeVlNaTRwU1dDV2pwR0lneTNIQVF0UDUzc2NyeGhDZ1hHNlgyZGtWYmxNMkQ1ajk2Z05qMWRaT2FDVWU5N3VzT1ZxYjl6RE44a3YzOExzS0lhX1kxM0t3LVlmVFZWWG1oTHhrckpUcjQ?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE96Z3FtUjRtVEtmdzZqY0VtVUU3ZmRuU1JKUlhPd1c3V0tuUUpicFNyRHpqbXZaTnZfeHhmaWJGN21fUWhSLXBmNTRVeW1hNDI1R3NkU2lsNXBtZHA3Q3o1RjRvS21qYi1vcDV2Z3JEZXN6X01WX2Z2eGdwTkQ3Y2s?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTE9GNFZWZXJOc0RLVW5zYkN1aXZmb1prNjNxZEtPbmJIcUt6akUwYl8xaE1wYUpQVk9NTDU5QnItZmtpd2V5eHVUbDRaVE5MVkctanlaTENaNXVveUZhWXphSFR5Z3VYOW80bTRRWThRdDFJbEdON1lQZ05Xa0dCWGs?oc=5
@@ -22308,6 +22362,7 @@ url:news.google.com/rss/articles/CBMif0FVX3lxTFBWLWZfbFVDYmJyZ3RwcVZFMmNyQ0stcGV
 url:news.google.com/rss/articles/CBMif0FVX3lxTFBWanFrS3EyOHNBUWxRbjRlVHVBVktySFpXcktLZ2l4bGMtX255VVk0LTFtd2lDaTN2Z1JlLWdVUEhrVUR4TDhTUEZpeFJ3SmI0ZXRxdjR5VjJscnNtMms1VmhZcGNjX0YybVJteVlQelFGWUlwVGNhcnRMUmtKRnc?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTFBidmJLdHJfc1U0RG40MVo3SG1pakRDNFdhdmtPdFFJbC04YUxMY2VLdUFyVEdEdEJRY3ZxdjZMM3Axb3dLMWY4Vk5vamFBaUFuZDBRSXEwS1FkLW9pQzgyMW8tc0VzYjZtRVZCc0tUSEdpS2xjU3R1UWZuQU1fS0k?oc=5
 url:news.google.com/rss/articles/CBMif0FVX3lxTFBlTGlScUw5dUg3WHNZd213UzlEMTNZeFNMVmIyY2ptSVVnQWVBNnZ1UG1VSDVMS0tra2dRbFhadFZXQlBFMmphTUsxTVFZaWlGUWNadndZNFZFYy1RVjlRN3lqVmN2aF9VVEZQQy1kMFh2UDJJTVBTaVlxMXFjYzA?oc=5
+url:news.google.com/rss/articles/CBMif0FVX3lxTFByVFdwcHppclg4NzdVLV9MaXFkc18wd0tjc1pwYzJvNkpyTWtxQVotNGhSbTVJQzhMV1hPVGExaVppdDBvZGFpRW5RMFJiR01mZGcySTJiSXpmVUtiODZFdGg1emQ3UEs0QlIyWi0ycDM2YnZJMVdmSkhtQVpNTzQ?oc=5
 url:news.google.com/rss/articles/CBMifEFVX3lxTE03QldtU1pZeFdNTTJaLTlqSnBCWWZLRG5vbDQyVUtER1VMcUE3NFpLcXZYRmN2M21Qd2QzX3lfTVktcGs1ZnVTZUxEZlRGbnNLV1BXYkRFRW92N3czU05lbDhCUHdtaWF1QkhDeFp6blYwNXlZUFpqemZQeGY?oc=5
 url:news.google.com/rss/articles/CBMifEFVX3lxTE14RXZ0OURPRG1qLXByS1VVSHA3VXpNZTR6TFI4ZW95MHpVa044amItM0RtNm93d0lFOHFGR0NRd0hBMWRGSXVKMWFPaWpYeVlmTWN2aEpRZmhNRTk3TENvT05KSzBGZzEtdDhPeGV5cEk3cFp6UEpPRjdSYms?oc=5
 url:news.google.com/rss/articles/CBMifEFVX3lxTE1QMVYwVTRUXzJvQ0szb1ZZX3BMTGlPRG9DcnJLejhuV1BQZjhrZzRLblgtRng5N3M5VmFrbHh0QWFjSENBdlRCWE5OYlc1U1RaeVVzU05LcE5YbF9TT3kxVFJsV1VoUWVjcUtvMnVjWGVHMmFNVjBTYUEzQ0HSAYIBQVVfeXFMTU9iUUtsbmFGaEFjZzNQdnRMU0lzUlA5R0VpRUtmSXVsWnI4cGNYaXZXd1VHZVdUUWtTVHotOXR0bkVDTlpTWkpsaTVJZXVZWFJVcUF6bkl4blMydFZjUU5qNDFpU3NDYlpZNjZiWFZmY2NRd1lzVzVKOFFIcHgtb2dGdw?oc=5
@@ -22318,6 +22373,7 @@ url:news.google.com/rss/articles/CBMiiwFBVV95cUxQMFBZUEFKdXNmRDZVU2x1QlMzWGVqMWN
 url:news.google.com/rss/articles/CBMijAFBVV95cUxNWnBhOWZEVXh5OHNCbC00UEtRZWdwOHplRnl1VFB6WC1uWVFDRmZjNnVHYlBvbEJkb01BbTcwdnJnSFdNRVVPODRfLWdfbHlYamZBeEl6al9RRUdBeWcyOUlpRnpOZFF2V2g3TFFEdk40NjhmMi1hc2NHQ01KenNWLVdsU2x2MFpUa2hITNIBjAFBVV95cUxNWnBhOWZEVXh5OHNCbC00UEtRZWdwOHplRnl1VFB6WC1uWVFDRmZjNnVHYlBvbEJkb01BbTcwdnJnSFdNRVVPODRfLWdfbHlYamZBeEl6al9RRUdBeWcyOUlpRnpOZFF2V2g3TFFEdk40NjhmMi1hc2NHQ01KenNWLVdsU2x2MFpUa2hITA?oc=5
 url:news.google.com/rss/articles/CBMijgFBVV95cUxNMmYzbGV2RlBLb3NKT2QxV1pTdjYzbEJpVldXeVpnTXZCUEExYVFiRW8zdDRtV21CVF8ycE5rVTZsbE5INzBrQzZvcThQamFURmRneVpObmxXNmhhWU0tMVZ4bXVaT0EwaDFseFBQdHh5YTJTbHZaeDRzUEJPRXA0aWp6aklkZlFIVWNCWjZR?oc=5
 url:news.google.com/rss/articles/CBMijgFBVV95cUxNQThvQTNMWkZrcnhtUkVDLU1ZdUVxVDZWM09Wa1FCYXJGRXpNc3ozQ0Y2VXY0eUtCT3UyWnVpSG10ME55SGRiek5rcFpkNjRVNHoxTEhvcnZBdTh2WElkaWp3akxENkV2N2hoc21ROWg3WmpKUUtfU2RnSy1FTmVtLUdDcEFTcG41cVlrcEN3?oc=5
+url:news.google.com/rss/articles/CBMijgFBVV95cUxNRk1RS1gzRWVMUmZNVEdnTHVUclVlQ2s0RDdPcDNTeWh1eEN2N0JsT3ZmNVkzUkRsMTZENjlEMkRiZ1VwSHdUYUliTjFGaUtmS1AxTkRPczJsTERHOVV1TU1acC1NbF9OZ1dHU0h5eEtoWl9qTGpxaFRFLUVzVnZjUDNZWEI2d1doVXdzelFn?oc=5
 url:news.google.com/rss/articles/CBMijgFBVV95cUxNVjFQODNPX182bl9iZDJ6OUt4Y3ZpNHNDTno0RkpmemEyR18zcG9RcXc5VW54WDVZUElLMU9DelJHSXhGcDJxQmJVRlFsNGdrazZLNk9hTU1IRXdpemJhN05iYUJFSzY4endLYWdhMVVDNmU5N3NQV2NpcHZxb3pZQjBuU0k2ZVJJTkpvS1J3?oc=5
 url:news.google.com/rss/articles/CBMijgFBVV95cUxNZ0dvclFlcHFLUXJiVUd5ZDU4N01HUm04NnZadlVaNVRncnBhT0o0bUN4c0dISHBCWjhqLUhvcGdSQmlyTTZlT3Q5WXdnanNQWDhBMHBzLUltS3o1dDMzdGpWVHdoYlNYNERiMXZzb1QzV3hTdmxQUi14T3VmQnhjRlBtbk1JeHpJOHRBOXN3?oc=5
 url:news.google.com/rss/articles/CBMijgFBVV95cUxNa1U0alhadE1jdDQ4ckwzejJ5aTVUY0ZidHBGNTExUFVmcDZXUEktTk1aNHZDYi1QRFVoLW5aMVR0eWhlaHFRM19FdU1BWGw0ci1oaFhIRXlVN3pYTFJnM0JvSVM1M0JOMjhLbTVZeHJVcEZxeVJscE5GcGpWUzc4ME4wT3N4Ty0yc2duYmNn?oc=5
@@ -22337,6 +22393,7 @@ url:news.google.com/rss/articles/CBMijgFBVV95cUxQa3lJdUhzUGVaR3NJek01bmwxZXpURFJ
 url:news.google.com/rss/articles/CBMijgFBVV95cUxQdDl5cU5QVzFrQ2otS3pENENQSEJNQUJ0WmhnU1hwdTkzWXZVX0F2SUpsalh0VWRYdWROdzVOYmdObkNJYmM1VjVPQThkSlJWT1dhY1NNaGFrMXhsTmxuN0VtYW1MQUtnbUVMVi02cDQ3ekRrbXAxMC1WTjM2a25ldjRzTEoyMlgxU3liUlhR?oc=5
 url:news.google.com/rss/articles/CBMijwFBVV95cUxPWWs5WC0wWkVoQU9jOXZxTDlOY1RLZ2dqTmtnR0FGemlSYlNLSmxTR3VmU0t5dHpENmhLTWVDMlVRYTJuXzlNU1QtZWZJSWxEemtyUWtoTC1IWnhyNXNVdFc1UVdaMTlVVF9WXzNIekIwR0FramotRDZXNURTemhPcFdGcmVvb29oNHpPUUlwSdIBjwFBVV95cUxPWWs5WC0wWkVoQU9jOXZxTDlOY1RLZ2dqTmtnR0FGemlSYlNLSmxTR3VmU0t5dHpENmhLTWVDMlVRYTJuXzlNU1QtZWZJSWxEemtyUWtoTC1IWnhyNXNVdFc1UVdaMTlVVF9WXzNIekIwR0FramotRDZXNURTemhPcFdGcmVvb29oNHpPUUlwSQ?oc=5
 url:news.google.com/rss/articles/CBMimwFBVV95cUxORnJIbGdkbTNhc25zdFZta05WLUtVTGRKV0tiT2dFdnB6ZEExQzNsdkVoQUNrZGs5SUZqdmx1WjNwUlBQNS1Wd2l2V1ZKVXNpZmpEMGJtaHRxYXdWTjVHQ2FLTDJwS2xaUHRiajhZWUhDWFJwU053NUZZNXlNclVnZ0toek9YbWpuNE1SM2tXTHZnaTA5TnFtSml5WQ?oc=5
+url:news.google.com/rss/articles/CBMimwFBVV95cUxPeDA0TjM5QlZ6NWgzR0lMT2hDcjlaNXA2WmtxRFk5TktwajZtSGhPdnVoeUwtejVYQmNFTTd1M3l5MmFBN2Z6cmU2TDBaaHZQT2tPVTJsb0tGcHVmSVlFcWZKc0FNN2o0UFluNDdTNFF4R3FSSEszQVVfb09HaUNOWjhZbDBCYktuLVEzVmgzc015ZTJKRzBjU1RlNA?oc=5
 url:news.google.com/rss/articles/CBMimwFBVV95cUxQbjFZN3ZJT3pRZ2ZWalNROFlRUlhFUnhGYTMzM3lwaGZKcEo5QWttYzhLY2gxTXg1YXMwVlhYbnN3MnRFTlZUYkNHR0VBVk0xUnZ3cHRDMHUtQ05vY1V3TF9aQWpiMkRsWkNzX1MzNU5WUVFXUGtSWGo1b29DQjFBbE1KSC1wcUdzQkRYNXY3S0R2dW5tYU1iaE96OA?oc=5
 url:news.google.com/rss/articles/CBMinAFBVV95cUxNUW9ZV1pTTTVyeUJRLVBkdDBzdXVpdTdMekQyaVV6R0p0cHByMHI5MFZzZm83VU9NU2dGUG9xbmVRT1hTakNVUFVZanJ1Qk9UOF9IMGJGYThzR0xMUXBwRk9hUWp6d0ZraEdocVJoUFEtd2ZvUU8zRzlsUnBDUU9oYXFqRE0wQWhIRDFFOHhpbEktR0s1WVZ1RUNOWl8?oc=5
 url:news.google.com/rss/articles/CBMinAFBVV95cUxQYXU3a3BBYklvbF9pWjVJLXJKSHZ1VG5ldFlZMlBCbm9oSGdJZGNqMXdTOXdyUHlJWVRnRzhoMFMxRC1FNHpkTEg1WjgwVlNWSXViZ3pleDlvZTNhWXdHX2Nyei1IMWNjeXlvdXFQdVc4REt1M3BJSU5FN3cxUW1RSWdwS0VpVmdWQ1JIQ1NxZnJ5UVpRUlZ6X3lucVY?oc=5
@@ -22423,13 +22480,17 @@ url:news.infoseek.co.jp/article/prtimes_000000034_000041680/
 url:news.infoseek.co.jp/article/prtimes_000000040_000057642/
 url:news.infoseek.co.jp/article/prtimes_000000041_000025107/
 url:news.infoseek.co.jp/article/prtimes_000000052_000069314/
+url:news.infoseek.co.jp/article/prtimes_000000067_000065672/
 url:news.infoseek.co.jp/article/prtimes_000000071_000046246/
 url:news.infoseek.co.jp/article/prtimes_000000079_000054589/
 url:news.infoseek.co.jp/article/prtimes_000000087_000039528/
 url:news.infoseek.co.jp/article/prtimes_000000089_000039528/
+url:news.infoseek.co.jp/article/prtimes_000000093_000136108/
 url:news.infoseek.co.jp/article/prtimes_000000102_000054747/
 url:news.infoseek.co.jp/article/prtimes_000000104_000096742/
 url:news.infoseek.co.jp/article/prtimes_000000173_000051750/
+url:news.infoseek.co.jp/article/prtimes_000000176_000162689/
+url:news.infoseek.co.jp/article/prtimes_000000177_000162689/
 url:news.infoseek.co.jp/article/prtimes_000000206_000058452/
 url:news.infoseek.co.jp/article/prtimes_000000217_000069732/
 url:news.infoseek.co.jp/article/prtimes_000000294_000011606/
@@ -23966,6 +24027,7 @@ url:news.yahoo.co.jp/articles/6a03d9ed9e8325e09e878471b1f6d8be61788d97?source=
 url:news.yahoo.co.jp/articles/6a0ae3d369272aaf7a7d00bf06f7590d3146aa9c?source=rss
 url:news.yahoo.co.jp/articles/6a2304143428fcfd184023e7b9ed16e3c8f48a1b?source=rss
 url:news.yahoo.co.jp/articles/6a283c4f71958f50153627c259f80b71c8c6f2a5
+url:news.yahoo.co.jp/articles/6a746258cc3d45a475466f2c106ed30362fa8f9b
 url:news.yahoo.co.jp/articles/6acb3da5f06e2580f44ac0553f24527186a65ede
 url:news.yahoo.co.jp/articles/6ade2a8adc93287303b65773e5aae394893c1027?source=rss
 url:news.yahoo.co.jp/articles/6aec2fec87d30481b715fa04bf3a3580808dbc93
@@ -24112,6 +24174,7 @@ url:news.yahoo.co.jp/articles/7e6de63a744d63e42f6d36088bdc3fd13aaa35f4
 url:news.yahoo.co.jp/articles/7e8472f4286e550cf3d4b1bf8728ea4bc0519c54
 url:news.yahoo.co.jp/articles/7e88104c02e2116c6d89a6e86e57f59d20b11ab2?source=rss
 url:news.yahoo.co.jp/articles/7f2b070778d124e53f85e972a0d15c9160b0fcb5
+url:news.yahoo.co.jp/articles/7f57d523741ca0f11b755e9dab3c09bb3fe53001
 url:news.yahoo.co.jp/articles/7f5a5b88c8a137058f46e8b106ef279396d0d90e?source=rss
 url:news.yahoo.co.jp/articles/7fb75df5ef6305c112bab7450d0a28f04ba20c48
 url:news.yahoo.co.jp/articles/803ed716449ef15bc796181bffac2d4d7df096a2
@@ -24322,6 +24385,7 @@ url:news.yahoo.co.jp/articles/9d2a5e1f1d703ef928f148824c538d41017e35e3
 url:news.yahoo.co.jp/articles/9d5aa817250cf5ce93b42f7a841d2ed414fb6ca8
 url:news.yahoo.co.jp/articles/9d7a744d1da8fd37ae092a48d06ce4e73cc93ce6
 url:news.yahoo.co.jp/articles/9d9aae36f9bcd9493a1155ee82237282d57de038
+url:news.yahoo.co.jp/articles/9dddbb55b4a4f0ab329f6e4debd1f981de005bfd
 url:news.yahoo.co.jp/articles/9e33cd551f195561c334b8cc1b3f3926b8a8b642
 url:news.yahoo.co.jp/articles/9e4eb531a00ec9c8e31523b5a6c7d6bb65d21023
 url:news.yahoo.co.jp/articles/9e70e9c855647092bba9f77c8df860d357dabdbd
@@ -27401,6 +27465,7 @@ url:travel.watch.impress.co.jp/docs/news/2161381.html
 url:travel.watch.impress.co.jp/docs/news/2162427.html
 url:travel.watch.impress.co.jp/docs/news/2163222.html
 url:travel.watch.impress.co.jp/docs/news/2163626.html
+url:travel.watch.impress.co.jp/docs/news/2165661.html
 url:travel.watch.impress.co.jp/docs/series/hotelstaff/2131357.html
 url:travel.watch.impress.co.jp/docs/series/inoue/2132032.html
 url:travel.watch.impress.co.jp/docs/series/rvpark/2126324.html
@@ -27850,6 +27915,7 @@ url:www.breakingtravelnews.com/news/article/discovery-hotels-resorts-joins-indon
 url:www.breakingtravelnews.com/news/article/dive-in-with-ruby-turns-urban-hotels-into-stages-for-europes-next-breakthro/
 url:www.breakingtravelnews.com/news/article/don-carlos-marbella-unveils-the-next-chapter-of-its-transformation/
 url:www.breakingtravelnews.com/news/article/doubletree-by-hilton-singapore-robertson-quay-opens-marking-brands-singapor/
+url:www.breakingtravelnews.com/news/article/doubletree-resort-by-hilton-hotel-paradise-valley-scottsdale-to-relaunch-as/
 url:www.breakingtravelnews.com/news/article/dubai-chambers-inaugural-business-groups-and-councils-awards/
 url:www.breakingtravelnews.com/news/article/dubai-marriott-harbour-hotel-suites-celebrates-17-years-in-the-heart-of-dub/
 url:www.breakingtravelnews.com/news/article/dubai-south-signs-agreement-with-cheval-collection-to-launch-cheval-south-b/
@@ -27962,6 +28028,7 @@ url:www.breakingtravelnews.com/news/article/ideas-named-a-leader-in-inaugural-id
 url:www.breakingtravelnews.com/news/article/ideas-to-convene-third-resorts-revenue-council/
 url:www.breakingtravelnews.com/news/article/idiliq-hotels-resorts-launches-most-premium-opening-to-date/
 url:www.breakingtravelnews.com/news/article/ihg-expands-voco-hotels-to-muar-malaysia/
+url:www.breakingtravelnews.com/news/article/ihg-hotels-resorts-accelerates-expansion-in-france/
 url:www.breakingtravelnews.com/news/article/ihg-hotels-resorts-brings-crowne-plaza-to-vienna/
 url:www.breakingtravelnews.com/news/article/ihg-hotels-resorts-brings-kimpton-to-phang-nga-expanding-luxury-lifestyle-f/
 url:www.breakingtravelnews.com/news/article/ihg-hotels-resorts-cements-its-place-as-the-home-of-australian-rugby/
@@ -28323,6 +28390,7 @@ url:www.chiba-tv.com/plus/detail/2026112241759
 url:www.chiba-tv.com/plus/detail/2026112247678
 url:www.chiba-tv.com/plus/detail/2026112255436
 url:www.chiba-tv.com/plus/detail/2026112264308
+url:www.chiba-tv.com/plus/detail/2026122333253
 url:www.chiba-tv.com/plus/detail/amp/2026061736548
 url:www.chiba-tv.com/plus/detail/amp/2026061737116
 url:www.chiba-tv.com/plus/detail/amp/2026061745568
@@ -29772,6 +29840,7 @@ url:www.hospitalitynet.org/opinion/4135865/fred-le-fichoux-c-w-in-hotels-everybo
 url:www.hospitalitynet.org/opinion/4135868/paris-hiltons-big-bet-on-ai-human-connection-and-hotel-profitability
 url:www.hospitalitynet.org/opinion/4135872/beyond-brick-and-mortar-what-hospitality-leaders-can-learn-from-airbnbs-exponential-model
 url:www.hospitalitynet.org/opinion/4135876/what-an-owners-representative-actually-does-during-hotel-development
+url:www.hospitalitynet.org/opinion/4135885/why-hotel-operator-selection-is-more-complex-than-it-looks
 url:www.hospitalitynet.org/opinion/4135907/three-brands-one-belief-how-to-scale-an-apartment-hotel-business
 url:www.hospitalitynet.org/opinion/4135958/habyt-are-rewriting-europes-hotel-rules-around-extended-stays
 url:www.hospitalitynet.org/opinion/4135961/for-seasonal-hotels-the-hardest-days-of-winter-operations-are-the-first-and-the-last
@@ -30185,6 +30254,7 @@ url:www.kankokeizai.com/2612061900kks/
 url:www.kankokeizai.com/2612070730kks/
 url:www.kankokeizai.com/2612082100kks/
 url:www.kankokeizai.com/2612121700kks/
+url:www.kankokeizai.com/2612181500kks/
 url:www.kankokeizai.com/2697211230kks/
 url:www.kankokeizai.com/2707270830kks/
 url:www.kankyo-business.jp/news/1b534738-cc5c-447b-8493-3ce2ae6c2a3f
@@ -31317,6 +31387,7 @@ url:www.ryoko-net.co.jp/?p=176836
 url:www.ryoko-net.co.jp/?p=176901
 url:www.ryoko-net.co.jp/?p=176970
 url:www.ryoko-net.co.jp/?p=177144
+url:www.ryoko-net.co.jp/?p=177211
 url:www.ryoko-net.co.jp/pr/detail.php?guid=
 url:www.ryutsuu.biz/accounts/s063079.html
 url:www.saga-s.co.jp/articles/-/1724829

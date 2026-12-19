@@ -23,6 +23,7 @@ facility:021c0431bd8f1beac486
 facility:025530a70bf3eeb90cff
 facility:02579f0c97e64bf7be02
 facility:026c1d7b462427b90ac5
+facility:02913adf401874c8b118
 facility:029205a7cf637bb5b2ac
 facility:029dce6c9840d072c782
 facility:02acc1499bb0a4da8f90
@@ -275,6 +276,7 @@ facility:1ca21e306bbb8e4266c5
 facility:1ca558aea470d92c5359
 facility:1cb2664b06bb50fb6b2a
 facility:1cc5fbd6cad5661da77e
+facility:1cca1b841c41d3bc1bb0
 facility:1cd33acd4ac95528c2d4
 facility:1cd403bd588a60f788f2
 facility:1cda798f8a56f8ea0034
@@ -1480,6 +1482,7 @@ facility:9749dc488cf4ac926431
 facility:97746649e4ede1ae5d94
 facility:977d44ec29b096aea148
 facility:97ae4fbb070af5c5d6c0
+facility:97bd4cf1415fa5d97f83
 facility:97d0d543a949dc68d46c
 facility:97f439d818e7e27694ab
 facility:97f840d09d86a6506333
@@ -5481,6 +5484,7 @@ title:50db6fc95b268cd55332
 title:50dfb4fbebcf5e3f7fc4
 title:50e60ef0158d8008d99b
 title:50e71a43a8b47ea0e89a
+title:50e7840f58a51d46976f
 title:50eb3751f21ee108c412
 title:5105b14a3413f8cb5c57
 title:5108818da5cf808982fb
@@ -5867,6 +5871,7 @@ title:5b36273df1b08623d727
 title:5b41ccf988b1c4840f03
 title:5b459aa0acecb1898c33
 title:5b50e9029897cd8ee292
+title:5b52a347f4dc610d2398
 title:5b5957b33429d49741dd
 title:5b5986279426753d9920
 title:5b5e3d8dd57d3708afaa
@@ -6345,6 +6350,7 @@ title:68b930dcac31c10df756
 title:68bb2af1341a4b6f809f
 title:68c352e740fd9ab43081
 title:68c53d5196bf59e82d3a
+title:68ce575ece84240531aa
 title:68dfc20cd250ba1d0cf4
 title:68e1d2ba2c55e0bda399
 title:68e5fad2d5cf9d29819e
@@ -7208,6 +7214,7 @@ title:8032a72c5dcf76d56102
 title:803a20d78f4db5e3c8d0
 title:803c8797def999cf0710
 title:803f37fba0b7af6d6347
+title:804278c23c7957ad80af
 title:804400ddc89ed56d79dc
 title:80510091b7ae800b5306
 title:80536f03d508099798dc
@@ -7271,6 +7278,7 @@ title:81ed55397df6634e4b51
 title:81f1ce66f25b75ddd740
 title:81fc9197bdd801b42d91
 title:81ff243e7cafe673d0a8
+title:8207f6ffb0165fb1cbc9
 title:820809484948d10adbe5
 title:820814182d288382a5f6
 title:8208924934a2613e5c72
@@ -10005,6 +10013,7 @@ title:c8821aa9a372f65c7364
 title:c89643f7b50e1d1f083c
 title:c89f46293cadd0b7a04f
 title:c8a2f3ef14dd7a9aad3f
+title:c8aacd4896b5624c45be
 title:c8ac4371243d91f9b4ff
 title:c8b5087bde7171968cda
 title:c8cb24946f8b44052fe8
@@ -10548,6 +10557,7 @@ title:d7174c9c111c2d94f0cc
 title:d71a93d42a132a65b6aa
 title:d72377cbaca64f1d949d
 title:d72e8a4f5cde70816664
+title:d72f6c1ec4679cc602d5
 title:d7381b9f87dbff2be9b5
 title:d740d5b634fd8b479c91
 title:d7490a525ecd834eed23
@@ -10856,6 +10866,7 @@ title:dfd2b8cf9503bdafe8a9
 title:dfde9a61523142da8fc7
 title:dfe5eb1f9b04db6b5109
 title:dfe6e55c14feb50dd3a8
+title:dfe8d9c59166e14c6a0c
 title:dfeaac9373f1ae245316
 title:dffe157cb8f24e7c9387
 title:dfff15568cd7ec7c31d9
@@ -10923,6 +10934,7 @@ title:e195e373ea41c5165601
 title:e19bbb0229052cd4adec
 title:e1a1f67b559d1327f5e4
 title:e1ae16c3f47696aecbce
+title:e1af22cacf6f4ed5dd48
 title:e1ba9108424cdfaf226d
 title:e1bbd1bb687a9c615686
 title:e1cbe87ec9592182fe5b
@@ -11367,6 +11379,7 @@ title:ed674bc925537779ef4b
 title:ed69159de070c16ec80d
 title:ed6be099309d989205de
 title:ed6e4ac894414bcb3022
+title:ed7ce7e72c42f0916265
 title:eda016808059917ed96f
 title:edaf26b51fc5a6133b9d
 title:edb1e54a46625e39a5a0
@@ -12065,6 +12078,7 @@ topic:025530a70bf3eeb90cff
 topic:02579f0c97e64bf7be02
 topic:025b7daeb5250e1181ca
 topic:026c1d7b462427b90ac5
+topic:02913adf401874c8b118
 topic:029205a7cf637bb5b2ac
 topic:029c47d0bb3ae2116923
 topic:029dce6c9840d072c782
@@ -12380,6 +12394,7 @@ topic:1ca21e306bbb8e4266c5
 topic:1ca558aea470d92c5359
 topic:1cb2664b06bb50fb6b2a
 topic:1cc5fbd6cad5661da77e
+topic:1cca1b841c41d3bc1bb0
 topic:1cd33acd4ac95528c2d4
 topic:1cd403bd588a60f788f2
 topic:1cda798f8a56f8ea0034
@@ -13920,6 +13935,7 @@ topic:97746649e4ede1ae5d94
 topic:977d44ec29b096aea148
 topic:97a1d28333bc3232117c
 topic:97ae4fbb070af5c5d6c0
+topic:97bd4cf1415fa5d97f83
 topic:97d0d543a949dc68d46c
 topic:97f439d818e7e27694ab
 topic:97f840d09d86a6506333
@@ -15276,6 +15292,7 @@ url:ampmedia.jp/2026/10/26/minn-naha/
 url:ampmedia.jp/2026/10/26/portside-inn-hakodate/
 url:ampmedia.jp/2026/10/29/grand-gentle-kobe/
 url:ampmedia.jp/2026/11/02/hirton-niseko-2611/
+url:ampmedia.jp/2026/12/18/kamakura-hyakunengura-1225/
 url:ampmedia.jp/2026/12/18/tokinosumika-2028/
 url:article.auone.jp/09606bd0-98cf-4d66-8aa0-0afade78fe4b
 url:article.auone.jp/1607fe4d-9c99-4125-a64d-632b0ca73131
@@ -16711,6 +16728,7 @@ url:kumanichi.com/articles/2039010
 url:kumanichi.com/articles/2053688
 url:kumanichi.com/articles/2055107
 url:kumanichi.com/articles/2068586
+url:kumanichi.com/articles/2069826
 url:kurashiki.goguynet.jp/2026/08/22/greenrichhotel/
 url:kurashiki.keizai.biz/headline/1323/
 url:kurumefan.com/rita-ookawa-hanzakai
@@ -19208,6 +19226,7 @@ url:news.yahoo.co.jp/articles/d0fd66e682d07fe3fbd3fe22070d5c6f661e39a7?page=
 url:news.yahoo.co.jp/articles/d10aff8e8c16b1b6cb0142bb075ce2742004abd4
 url:news.yahoo.co.jp/articles/d144e8b4c05de03c8a3d993fb58dbb9ae7cfb073
 url:news.yahoo.co.jp/articles/d17046e8489f0acfb54ae9686b6c98e0c60e7408
+url:news.yahoo.co.jp/articles/d1b774cc63ff57fccdbf504ae613f055f91a4209
 url:news.yahoo.co.jp/articles/d1cac138fbca65d8d418447a649c420d6b75ad76
 url:news.yahoo.co.jp/articles/d1cdb23ec2c63ec1114f7cea696180a161cc5638
 url:news.yahoo.co.jp/articles/d20a8f4ce1300c6a0489f7d638531aec0638f0a5
@@ -20674,6 +20693,7 @@ url:sumida.goguynet.jp/2026/08/03/lawsonkamezawa/
 url:sumida.keizai.biz/headline/1985/
 url:t.co/1yONNjHUUm
 url:t.co/4fJXJ0pnVh
+url:t.co/CxL0KOTgMn
 url:t.co/KRIonRS4CR
 url:t.co/Vq3TDge3mx
 url:t.co/d82uAL5ED5
@@ -23170,6 +23190,7 @@ url:www.kankokeizai.com/2612082100kks/
 url:www.kankokeizai.com/2612121700kks/
 url:www.kankokeizai.com/2612181500kks/
 url:www.kankokeizai.com/2612191600ks-2/
+url:www.kankokeizai.com/2612200800kks/
 url:www.kankyo-business.jp/news/1b534738-cc5c-447b-8493-3ce2ae6c2a3f
 url:www.karuizawa.co.jp/topics/2026/10/villa-prince1277.php
 url:www.kateigaho.com/travel/local/182692
@@ -23720,6 +23741,7 @@ url:www.nishinippon.co.jp/item/1567374/
 url:www.nishinippon.co.jp/item/1567475/
 url:www.nishinippon.co.jp/item/1569255/
 url:www.nishinippon.co.jp/item/1573097/
+url:www.nishinippon.co.jp/item/1573855/
 url:www.nli-research.co.jp/report/detail/id
 url:www.nna.jp/news/2936433
 url:www.nna.jp/news/2944931
@@ -24100,6 +24122,7 @@ url:www.sanyonews.jp/article/2028212?rct=
 url:www.sanyonews.jp/article/2029627
 url:www.sanyonews.jp/article/2029764?rct=
 url:www.sanyonews.jp/article/2034850?kw=
+url:www.sanyonews.jp/article/2040565?kw=
 url:www.sbigroup.co.jp/news/2026/1030_16699.html
 url:www.sbigroup.co.jp/news/pr/2026/1023_16676.html
 url:www.securities.io/ja/flex-buys-selfbook-to-pair-hotel-payments-with-travel-concierge/
@@ -24401,6 +24424,7 @@ url:www.traicy.com/posts/20261213395959/
 url:www.traicy.com/posts/20261214386062/
 url:www.traicy.com/posts/20261216388981/
 url:www.traicy.com/posts/20261218384531/
+url:www.traicy.com/posts/20261218397990/
 url:www.traicy.com/posts/20261219398079/
 url:www.travelnews.co.jp/news/inbound/2026061912010349639.html
 url:www.travelnews.co.jp/news/inbound/2026082012160950365.html
@@ -24583,6 +24607,7 @@ url:www.vietnam.vn/ja/cu-bat-tay-lich-su-50-000-combo-bay-nghi-duong-phu-quoc-4-
 url:www.vietnam.vn/ja/dai-dien-flc-chung-toi-khong-chi-ban-phong-nghi-ma-cung-dia-phuong-ban-diem-den-du-suc-canh-tranh
 url:www.vietnam.vn/ja/dat-vang-kim-ma-lai-day-song-vi-thuong-vu-ban-khach-san-daewoo-6-000-ty-dong
 url:www.vietnam.vn/ja/de-xuat-khu-khach-san-thuong-mai-dich-vu-51-ha-tai-san-bay-quoc-te-phu-quoc
+url:www.vietnam.vn/ja/dien-mao-khu-biet-thu-an-duong-khoang-nong-vinhomes-sap-ra-mat-tai-tuyen-quang
 url:www.vietnam.vn/ja/do-dang-khu-nghi-duong-hang-tram-trieu-usd-ben-vinh-lang-co
 url:www.vietnam.vn/ja/doanh-nghiep-trung-dau-gia-dat-vang-xay-khach-san-5-sao-o-hn-bo-coc
 url:www.vietnam.vn/ja/doanh-nghiep-trung-dau-gia-khu-dat-vang-xay-khach-san-5-sao-o-ha-noi-bat-ngo-bo-coc
@@ -24625,6 +24650,7 @@ url:www.vietnam.vn/ja/khoi-cong-khu-khach-san-can-ho-dich-vu-va-trung-tam-hoi-ng
 url:www.vietnam.vn/ja/khoi-cong-quan-the-du-lich-16-200-ti-dong-tai-quang-tri-cu-hich-cho-he-sinh-thai-dich-vu-va-luu-tru
 url:www.vietnam.vn/ja/khoi-cong-to-hop-khach-san-van-phong-thuong-mai-dich-vu-5-sao-tai-dong-anh-ha-noi
 url:www.vietnam.vn/ja/khoi-cong-xay-dung-khach-san-thuoc-du-an-khu-du-lich-ho-suoi-cam
+url:www.vietnam.vn/ja/khong-ep-duong-bay-quoc-te-chuyen-ngay-tu-tan-son-nhat-sang-long-thanh
 url:www.vietnam.vn/ja/khu-du-lich-quat-lam-duoc-doi-ten-thanh-khu-du-lich-giao-ninh
 url:www.vietnam.vn/ja/lanh-dao-tinh-khao-sat-tinh-hinh-trien-khai-du-an-khach-san-san-golf-hoang-dong
 url:www.vietnam.vn/ja/lusso-saigon-lon-nhat-ve-quy-mo-trong-danh-muc-worldhotels-chau-a-thai-binh-duong

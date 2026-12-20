@@ -34,8 +34,7 @@ def deliver():
     password = "".join(os.getenv("DIGEST_GMAIL_APP_PASSWORD", "").split())
     raw = os.getenv("DIGEST_RECIPIENTS", "").strip().lower()
     if not raw or not password:
-        print("Digest disabled: missing configuration")
-        return
+        raise RuntimeError("Digest disabled: missing configuration")
     addresses = list(dict.fromkeys(re.split(r"[,;\s]+", raw)))
     if not all(re.fullmatch(r"[a-z0-9._+-]+@temairazu\.com", a) for a in addresses):
         raise ValueError("Invalid internal address")
@@ -46,7 +45,7 @@ def deliver():
     msg = EmailMessage()
     msg["From"] = f"Hotel News Digest <{SENDER}>"
     msg["To"] = "undisclosed-recipients:;"
-    edition = {"0 23 * * *": "朝刊", "0 4 * * *": "昼刊", "0 11 * * *": "夕刊"}[os.environ["EDITION"]]
+    edition = {"0 23 * * *": "朝刊", "0 4 * * *": "昼刊", "0 11 * * *": "夕刊", "manual": "臨時便"}[os.environ["EDITION"]]
     msg["Subject"] = f"【{edition}】宿泊業界ニュース｜{len(queue)}件"
     msg.set_content("Hotel News Digest\n\n" + "\n\n".join(
         f"{i}. {title}\n{url}" for i, (url, title) in enumerate(queue.items(), 1)))
@@ -54,6 +53,7 @@ def deliver():
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=40) as smtp:
             smtp.login(SENDER, password)
             refused = smtp.send_message(msg, from_addr=SENDER, to_addrs=addresses)
+            print(f"SMTP accepted: {len(queue)} articles, {len(addresses)-len(refused)} recipients")
             QUEUE.write_text("{}\n", encoding="utf-8")
             if refused:
                 raise RuntimeError("Partial delivery. Check Gmail before retrying.")

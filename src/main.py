@@ -1688,6 +1688,10 @@ def main():
             f" / 重複スキップ{sheet_skip_count}件"
         )
 
+    if os.getenv("QUEUE_DIGEST") == "true":
+        from digest import enqueue
+        enqueue(email_draft_candidates)
+
     for url in posted_count_candidates:
         new_posted_urls.add(url)
 

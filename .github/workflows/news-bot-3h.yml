@@ -1,12 +1,24 @@
 name: news-bot (every 3h) v2
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/news-bot-3h.yml']
   schedule:
     - cron: "0 */3 * * *"      # 3時間おき（UTC）
     - cron: "0 23 * * *"  # 08:00 JST
     - cron: "0 4 * * *"   # 13:00 JST
     - cron: "0 11 * * *"  # 20:00 JST
   workflow_dispatch:
+    inputs:
+      action:
+        description: "Collect news or send pending articles to configured recipients"
+        type: choice
+        required: true
+        default: collect
+        options:
+          - collect
+          - send-digest
 
 permissions:
   contents: write              # state/posted_urls.txt をGitHubへ保存するために必要
@@ -17,7 +29,10 @@ concurrency:
 
 jobs:
   digest:
-    if: github.event_name == 'schedule' && github.event.schedule != '0 */3 * * *'
+    if: >-
+      (github.event_name == 'push' && github.event.head_commit.message == 'Send pending lunch digest 2026-12-20 once') ||
+      (github.event_name == 'schedule' && github.event.schedule != '0 */3 * * *') ||
+      (github.event_name == 'workflow_dispatch' && inputs.action == 'send-digest' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -26,10 +41,15 @@ jobs:
           ref: main
       - name: Send pending news
         env:
-          EDITION: ${{ github.event.schedule }}
+          EDITION: ${{ github.event.schedule || (github.event_name == 'push' && '0 4 * * *') || 'manual' }}
           DIGEST_GMAIL_APP_PASSWORD: ${{ secrets.DIGEST_GMAIL_APP_PASSWORD }}
           DIGEST_RECIPIENTS: ${{ secrets.DIGEST_RECIPIENTS }}
-        run: python3 src/digest.py
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(git hash-object state/digest.json)" != "372f3fd255e2d0ba5d347cce635fcd1d65aec32e" ]; then
+            echo 'Batch changed; skipping one-time request'
+            exit 0
+          fi
+          python3 src/digest.py
       - name: Save delivery state
         if: always() && hashFiles('state/digest.json') != ''
         run: |
@@ -42,7 +62,7 @@ jobs:
           fi
 
   run:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 */3 * * *'
+    if: (github.event_name == 'workflow_dispatch' && inputs.action != 'send-digest') || github.event.schedule == '0 */3 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
